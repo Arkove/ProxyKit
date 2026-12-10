@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Vatican City · VA</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="76" fill="#F3F0E8"/><polygon points="0,0 116,0 116,76 0,76" fill="#E8BC3B"/><path d="M162 19L201 57" fill="none" stroke="#E8BC3B" stroke-width="7"/><path d="M201 19L162 57" fill="none" stroke="#8D6A43" stroke-width="7"/><circle cx="162" cy="18" r="8" fill="none" stroke="#E8BC3B" stroke-width="5"/><circle cx="201" cy="18" r="8" fill="none" stroke="#8D6A43" stroke-width="5"/></svg></g><g fill="#20252A" transform="translate(24.6581 139.9359) scale(0.068370 -0.068370)"><path transform="translate(0 0)" d="M517 0H985L1484 1490H1095L894 835C848 676 802 509 754 332C704 509 656 676 607 835L398 1490H5Z"/><path transform="translate(1512 0)" d="M5 0H396L487 287H1016L1104 0H1506L991 1490H517ZM577 568 604 655C656 821 704 984 755 1167C805 984 853 821 902 655L929 568Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

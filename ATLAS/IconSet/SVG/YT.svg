@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Mayotte · YT</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="76" fill="#F3F0E8"/><rect x="0" y="0" width="48" height="76" fill="#29466E"/><rect x="192" y="0" width="48" height="76" fill="#CE3449"/><path d="M95 12Q69 21 93 43Q111 57 92 65L110 66Q126 51 107 37Q94 27 111 19Z" fill="#5C9EC3"/><path d="M145 12Q171 21 147 43Q129 57 148 65L130 66Q114 51 133 37Q146 27 129 19Z" fill="#5C9EC3"/></svg></g><g fill="#20252A" transform="translate(24.6256 144.7870) scale(0.074882 -0.074882)"><path transform="translate(0 0)" d="M558 0H907V533L1448 1490H1039L815 1057C787 1003 760 949 735 895C708 949 680 1003 651 1057L416 1490H5L558 533Z"/><path transform="translate(1477 0)" d="M42 1184H481V0H841V1184H1279V1490H42Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

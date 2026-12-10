@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · United Kingdom · UK</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><rect x="0" y="0" width="240" height="76" fill="#29466E"/><path d="M-12 0L252 76" stroke="#F3F0E8" stroke-width="19" fill="none"/><path d="M-12 76L252 0" stroke="#F3F0E8" stroke-width="19" fill="none"/><path d="M-12 0L252 76" stroke="#CE3449" stroke-width="7" fill="none"/><path d="M-12 76L252 0" stroke="#CE3449" stroke-width="7" fill="none"/><rect x="0" y="25" width="240" height="26" fill="#F3F0E8"/><rect x="105" y="0" width="30" height="76" fill="#F3F0E8"/><rect x="0" y="32" width="240" height="12" fill="#CE3449"/><rect x="113" y="0" width="14" height="76" fill="#CE3449"/></g><g fill="#20252A" transform="translate(18.1015 142.7934) scale(0.073388 -0.073388)"><path transform="translate(0 0)" d="M722 -24C1101 -24 1349 195 1349 524V1490H998V553C998 395 888 282 722 282C557 282 445 396 445 553V1490H94V524C94 195 341 -24 722 -24Z"/><path transform="translate(1461 0)" d="M96 0H456V379L645 605L1028 0H1440L880 848L1419 1490H996L663 1082C594 996 525 911 456 825V1490H96Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

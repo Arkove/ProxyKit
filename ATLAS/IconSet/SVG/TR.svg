@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Türkiye · TR</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><rect x="0" y="0" width="240" height="76" fill="#CE3449"/><circle cx="101" cy="38" r="32" fill="#F3F0E8"/><circle cx="114.76" cy="33.84" r="26.56" fill="#CE3449"/><polygon points="153.00,18.00 158.05,31.04 172.02,31.82 161.18,40.66 164.76,54.18 153.00,46.60 141.24,54.18 144.82,40.66 133.98,31.82 147.95,31.04" fill="#F3F0E8"/></g><g fill="#20252A" transform="translate(21.6825 147.8459) scale(0.078988 -0.078988)"><path transform="translate(0 0)" d="M42 1184H481V0H841V1184H1279V1490H42Z"/><path transform="translate(1339 0)" d="M96 0H456V495H688L931 0H1311L1025 568C1181 649 1272 795 1272 986C1272 1295 1055 1490 710 1490H96ZM456 778V1195H685C830 1195 920 1113 920 986C920 860 830 778 686 778Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

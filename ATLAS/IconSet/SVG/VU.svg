@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Vanuatu · VU</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="38.05" fill="#CE3449"/><rect x="0" y="38" width="240" height="38.05" fill="#287D56"/><polygon points="0,0 113,27 240,27 240,49 113,49 0,76" fill="#E8BC3B"/><polygon points="0,8 110,32 240,32 240,44 110,44 0,68" fill="#20252A"/><circle cx="37" cy="38" r="21" fill="#E8BC3B"/><circle cx="45.82" cy="35.48" r="17.22" fill="#20252A"/></svg></g><g fill="#20252A" transform="translate(24.6394 141.8704) scale(0.072129 -0.072129)"><path transform="translate(0 0)" d="M517 0H985L1484 1490H1095L894 835C848 676 802 509 754 332C704 509 656 676 607 835L398 1490H5Z"/><path transform="translate(1512 0)" d="M722 -24C1101 -24 1349 195 1349 524V1490H998V553C998 395 888 282 722 282C557 282 445 396 445 553V1490H94V524C94 195 341 -24 722 -24Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

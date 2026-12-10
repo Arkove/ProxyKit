@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · U.S. Virgin Islands · VI</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="76" fill="#F3F0E8"/><path d="M84 19Q105 13 120 33Q135 13 156 19L132 42L120 53L108 42Z" fill="#E8BC3B"/><path d="M101 18H139V40Q137 58 120 67Q103 58 101 40Z" fill="#F3F0E8"/><rect x="108" y="27" width="24" height="9" fill="#CE3449"/><circle cx="120" cy="48" r="8" fill="#CE3449"/><rect x="50" y="26" width="10" height="28" fill="#29466E"/><rect x="180" y="26" width="10" height="28" fill="#29466E"/></svg></g><g fill="#20252A" transform="translate(46.5641 150.5000) scale(0.082550 -0.082550)"><path transform="translate(0 0)" d="M517 0H985L1484 1490H1095L894 835C848 676 802 509 754 332C704 509 656 676 607 835L398 1490H5Z"/><path transform="translate(1512 0)" d="M456 1490H96V0H456Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

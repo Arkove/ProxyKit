@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · St. Vincent &amp; Grenadines · VC</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="80.05" height="76" fill="#376AA0"/><rect x="80" y="0" width="80.05" height="76" fill="#E8BC3B"/><rect x="160" y="0" width="80.05" height="76" fill="#287D56"/><polygon points="110,20 120,7 130,20 120,33" fill="#287D56"/><polygon points="96,46 106,33 116,46 106,59" fill="#287D56"/><polygon points="124,46 134,33 144,46 134,59" fill="#287D56"/></svg></g><g fill="#20252A" transform="translate(24.6506 141.0590) scale(0.069878 -0.069878)"><path transform="translate(0 0)" d="M517 0H985L1484 1490H1095L894 835C848 676 802 509 754 332C704 509 656 676 607 835L398 1490H5Z"/><path transform="translate(1512 0)" d="M768 -24C1132 -24 1396 199 1441 541H1079C1047 383 934 290 774 290C544 290 414 461 414 744C414 1028 545 1200 774 1200C934 1200 1048 1106 1078 947H1441C1397 1289 1132 1514 768 1514C359 1514 52 1231 52 744C52 261 359 -24 768 -24Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

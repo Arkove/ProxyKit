@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Tanzania · TZ</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="76" fill="#376AA0"/><polygon points="0,0 240,0 0,76" fill="#287D56"/><path d="M0 76L240 0" fill="none" stroke="#E8BC3B" stroke-width="35"/><path d="M0 76L240 0" fill="none" stroke="#20252A" stroke-width="25"/></svg></g><g fill="#20252A" transform="translate(21.6308 148.7625) scale(0.080218 -0.080218)"><path transform="translate(0 0)" d="M42 1184H481V0H841V1184H1279V1490H42Z"/><path transform="translate(1345 0)" d="M52 0H1265V306H500C554 366 607 427 658 487L1258 1216V1490H70V1184H818C765 1125 713 1065 662 1006L52 274Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

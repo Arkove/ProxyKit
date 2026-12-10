@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Wallis &amp; Futuna · WF</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="76" fill="#CE3449"/><rect x="0" y="0" width="32" height="76" fill="#29466E"/><rect x="32" y="0" width="32" height="76" fill="#F3F0E8"/><rect x="64" y="0" width="32" height="76" fill="#CE3449"/><polygon points="139,38 172,8 205,38 172,68" fill="#F3F0E8"/><rect x="166" y="19" width="12" height="38" fill="#CE3449"/><rect x="153" y="32" width="38" height="12" fill="#CE3449"/></svg></g><g fill="#20252A" transform="translate(24.6852 135.9040) scale(0.062958 -0.062958)"><path transform="translate(0 0)" d="M402 0H801L991 753C1007 816 1022 889 1040 976C1058 889 1073 816 1089 753L1280 0H1678L2076 1490H1688L1540 828C1512 697 1486 567 1462 436C1436 567 1408 697 1378 828L1219 1490H862L703 828C672 696 644 565 618 434C594 565 568 696 540 828L392 1490H5Z"/><path transform="translate(2105 0)" d="M96 0H456V571H1127V867H456V1184H1172V1490H96Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

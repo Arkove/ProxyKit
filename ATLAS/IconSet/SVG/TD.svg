@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Chad · TD</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="80.05" height="76" fill="#29466E"/><rect x="80" y="0" width="80.05" height="76" fill="#E8BC3B"/><rect x="160" y="0" width="80.05" height="76" fill="#CE3449"/></svg></g><g fill="#20252A" transform="translate(21.7908 145.9251) scale(0.076409 -0.076409)"><path transform="translate(0 0)" d="M42 1184H481V0H841V1184H1279V1490H42Z"/><path transform="translate(1345 0)" d="M649 0C1107 0 1393 290 1393 745C1393 1200 1103 1490 649 1490H96V0ZM456 300V1190H627C901 1190 1031 1039 1031 745C1031 452 904 300 631 300Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>
