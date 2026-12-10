@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Western Sahara · EH</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="25.3833" fill="#20252A"/><rect x="0" y="25.3333" width="240" height="25.3833" fill="#F3F0E8"/><rect x="0" y="50.6667" width="240" height="25.3833" fill="#287D56"/><polygon points="0,0 81,38 0,76" fill="#CE3449"/><rect x="89" y="20" width="87" height="36" fill="#F3F0E8"/><circle cx="124" cy="38" r="19" fill="#CE3449"/><circle cx="131.98" cy="35.72" r="15.58" fill="#F3F0E8"/><polygon points="151,28 153.53,34.52 160.51,34.91 155.09,39.33 156.88,46.09 151,42.3 145.12,46.09 146.91,39.33 141.49,34.91 148.47,34.52" fill="#CE3449"/></svg></g><g fill="#20252A" transform="translate(17.3319 148.5076) scale(0.079876 -0.079876)"><path transform="translate(0 0)" d="M96 0H1206V306H456V600H1149V897H456V1184H1206V1490H96Z"/><path transform="translate(1292 0)" d="M96 0H456V605H1023V0H1383V1490H1023V911H456V1490H96Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

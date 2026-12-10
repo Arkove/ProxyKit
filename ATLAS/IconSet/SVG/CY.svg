@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Cyprus · CY</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><polygon points="73,34 108,26 130,32 180,13 157,36 139,45 123,48 110,61 94,53 78,55 64,46" fill="#D77B3E"/><path d="M77 66Q121 78 162 61L160 68Q121 81 77 71Z" fill="#26816C"/></g><g fill="#20252A" transform="translate(21.3113 141.8478) scale(0.070937 -0.070937)"><path transform="translate(0 0)" d="M768 -24C1132 -24 1396 199 1441 541H1079C1047 383 934 290 774 290C544 290 414 461 414 744C414 1028 545 1200 774 1200C934 1200 1048 1106 1078 947H1441C1397 1289 1132 1514 768 1514C359 1514 52 1231 52 744C52 261 359 -24 768 -24Z"/><path transform="translate(1508 0)" d="M558 0H907V533L1448 1490H1039L815 1057C787 1003 760 949 735 895C708 949 680 1003 651 1057L416 1490H5L558 533Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

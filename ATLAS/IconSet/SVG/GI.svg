@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Gibraltar · GI</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="76" fill="#F3F0E8"/><rect x="0" y="52" width="240" height="24" fill="#CE3449"/><path d="M91 50V21H101V12H111V21H129V12H139V21H149V50Z" fill="#CE3449"/><rect x="115" y="36" width="10" height="14" fill="#F3F0E8"/><circle cx="120" cy="58" r="7" fill="none" stroke="#E8BC3B" stroke-width="4"/><path d="M120 65L120 74" fill="none" stroke="#E8BC3B" stroke-width="4"/></svg></g><g fill="#20252A" transform="translate(46.3066 148.5806) scale(0.079974 -0.079974)"><path transform="translate(0 0)" d="M772 -24C1171 -24 1446 231 1446 609V811H796V547H1094C1091 393 972 290 783 290C548 290 414 458 414 744C414 1031 547 1200 779 1200C940 1200 1042 1116 1069 984H1435C1402 1301 1117 1514 766 1514C361 1514 52 1231 52 744C52 279 339 -24 772 -24Z"/><path transform="translate(1535 0)" d="M456 1490H96V0H456Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

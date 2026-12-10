@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Egypt · EG</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><rect x="0" y="0.0" width="240" height="25.35333333333333" fill="#CE3449"/><rect x="0" y="25.333333333333332" width="240" height="25.35333333333333" fill="#F3F0E8"/><rect x="0" y="50.666666666666664" width="240" height="25.35333333333333" fill="#272C30"/><polygon points="120,21 108,26 93,24 101,42 113,45 120,61 127,45 139,42 147,24 132,26" fill="#E4AF43"/></g><g fill="#20252A" transform="translate(17.4977 147.2208) scale(0.078149 -0.078149)"><path transform="translate(0 0)" d="M96 0H1206V306H456V600H1149V897H456V1184H1206V1490H96Z"/><path transform="translate(1286 0)" d="M772 -24C1171 -24 1446 231 1446 609V811H796V547H1094C1091 393 972 290 783 290C548 290 414 458 414 744C414 1031 547 1200 779 1200C940 1200 1042 1116 1069 984H1435C1402 1301 1117 1514 766 1514C361 1514 52 1231 52 744C52 279 339 -24 772 -24Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

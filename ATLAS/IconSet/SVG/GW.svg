@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Guinea-Bissau · GW</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="38.05" fill="#E8BC3B"/><rect x="0" y="38" width="240" height="38.05" fill="#287D56"/><rect x="0" y="0" width="89" height="76" fill="#CE3449"/><polygon points="43,16 48.56,30.35 63.92,31.2 52,40.92 55.93,55.8 43,47.46 30.07,55.8 34,40.92 22.08,31.2 37.44,30.35" fill="#20252A"/></svg></g><g fill="#20252A" transform="translate(21.9902 132.1217) scale(0.057881 -0.057881)"><path transform="translate(0 0)" d="M772 -24C1171 -24 1446 231 1446 609V811H796V547H1094C1091 393 972 290 783 290C548 290 414 458 414 744C414 1031 547 1200 779 1200C940 1200 1042 1116 1069 984H1435C1402 1301 1117 1514 766 1514C361 1514 52 1231 52 744C52 279 339 -24 772 -24Z"/><path transform="translate(1535 0)" d="M402 0H801L991 753C1007 816 1022 889 1040 976C1058 889 1073 816 1089 753L1280 0H1678L2076 1490H1688L1540 828C1512 697 1486 567 1462 436C1436 567 1408 697 1378 828L1219 1490H862L703 828C672 696 644 565 618 434C594 565 568 696 540 828L392 1490H5Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

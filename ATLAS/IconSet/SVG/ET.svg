@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Ethiopia · ET</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="25.3833" fill="#287D56"/><rect x="0" y="25.3333" width="240" height="25.3833" fill="#E8BC3B"/><rect x="0" y="50.6667" width="240" height="25.3833" fill="#CE3449"/><circle cx="120" cy="38" r="30" fill="#376AA0"/><polygon points="120,15 126.08,29.63 141.87,30.89 129.84,41.2 133.52,56.61 120,48.35 106.48,56.61 110.16,41.2 98.13,30.89 113.92,29.63" fill="#E8BC3B"/></svg></g><g fill="#20252A" transform="translate(17.9191 150.5000) scale(0.082550 -0.082550)"><path transform="translate(0 0)" d="M96 0H1206V306H456V600H1149V897H456V1184H1206V1490H96Z"/><path transform="translate(1292 0)" d="M42 1184H481V0H841V1184H1279V1490H42Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

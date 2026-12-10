@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Algeria · DZ</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="76" fill="#F3F0E8"/><polygon points="0,0 120,0 120,76 0,76" fill="#287D56"/><circle cx="120" cy="38" r="29" fill="#CE3449"/><circle cx="130" cy="34" r="23" fill="#F3F0E8"/><polygon points="143,23 146.79,32.78 157.27,33.36 149.13,39.99 151.82,50.14 143,44.45 134.18,50.14 136.87,39.99 128.73,33.36 139.21,32.78" fill="#CE3449"/></svg></g><g fill="#20252A" transform="translate(17.5034 147.1766) scale(0.078089 -0.078089)"><path transform="translate(0 0)" d="M649 0C1107 0 1393 290 1393 745C1393 1200 1103 1490 649 1490H96V0ZM456 300V1190H627C901 1190 1031 1039 1031 745C1031 452 904 300 631 300Z"/><path transform="translate(1469 0)" d="M52 0H1265V306H500C554 366 607 427 658 487L1258 1216V1490H70V1184H818C765 1125 713 1065 662 1006L52 274Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

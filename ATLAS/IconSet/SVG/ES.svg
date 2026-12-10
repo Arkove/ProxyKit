@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Spain · ES</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><rect x="0" y="0" width="240" height="17" fill="#CE3449"/><rect x="0" y="17" width="240" height="42" fill="#E4AF43"/><rect x="0" y="59" width="240" height="17" fill="#CE3449"/><rect x="63" y="27" width="16" height="22" fill="#CE3449"/><rect x="61" y="25" width="20" height="4" fill="#CE3449"/></g><g fill="#20252A" transform="translate(20.7149 148.5806) scale(0.079974 -0.079974)"><path transform="translate(0 0)" d="M96 0H1206V306H456V600H1149V897H456V1184H1206V1490H96Z"/><path transform="translate(1286 0)" d="M689 -24C1073 -24 1301 153 1301 453C1301 683 1158 814 828 880L697 906C527 941 456 986 456 1067C456 1160 551 1225 687 1225C829 1225 924 1149 934 1026H1267C1258 1331 1039 1514 682 1514C332 1514 96 1327 96 1050C96 833 245 689 536 629L689 598C868 561 945 512 945 427C945 329 844 265 692 265C520 265 415 349 410 492H67C67 163 292 -24 689 -24Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>
