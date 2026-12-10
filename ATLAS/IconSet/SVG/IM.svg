@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Isle of Man · IM</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="76" fill="#CE3449"/><path transform="rotate(0 120 38)" d="M120 38L120 13H143V22H130V45Z" fill="#F3F0E8"/><path transform="rotate(120 120 38)" d="M120 38L120 13H143V22H130V45Z" fill="#F3F0E8"/><path transform="rotate(240 120 38)" d="M120 38L120 13H143V22H130V45Z" fill="#F3F0E8"/></svg></g><g fill="#20252A" transform="translate(27.4124 150.5000) scale(0.082550 -0.082550)"><path transform="translate(0 0)" d="M456 1490H96V0H456Z"/><path transform="translate(576 0)" d="M96 0H449V645C449 743 442 922 438 1093C487 919 537 741 568 645L786 0H1077L1291 645C1323 745 1374 932 1424 1113C1420 936 1412 747 1412 645V0H1765V1490H1232L1042 905C1014 810 969 646 932 505C895 646 849 810 820 905L628 1490H96Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

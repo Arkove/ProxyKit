@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Libya · LY</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="76" fill="#20252A"/><rect x="0" y="0" width="240" height="19" fill="#CE3449"/><rect x="0" y="57" width="240" height="19" fill="#287D56"/><circle cx="109" cy="38" r="19" fill="#F3F0E8"/><circle cx="116.98" cy="35.72" r="15.58" fill="#20252A"/><polygon points="140,27 142.78,34.17 150.46,34.6 144.5,39.46 146.47,46.9 140,42.73 133.53,46.9 135.5,39.46 129.54,34.6 137.22,34.17" fill="#F3F0E8"/></svg></g><g fill="#20252A" transform="translate(17.1957 149.5643) scale(0.081294 -0.081294)"><path transform="translate(0 0)" d="M96 0H1116V306H456V1490H96Z"/><path transform="translate(1182 0)" d="M558 0H907V533L1448 1490H1039L815 1057C787 1003 760 949 735 895C708 949 680 1003 651 1057L416 1490H5L558 533Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

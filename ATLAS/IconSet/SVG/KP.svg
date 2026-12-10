@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · North Korea · KP</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="76" fill="#29466E"/><rect x="0" y="13" width="240" height="50" fill="#F3F0E8"/><rect x="0" y="18" width="240" height="40" fill="#CE3449"/><circle cx="74" cy="38" r="26" fill="#F3F0E8"/><polygon points="74,20 78.55,31.74 91.12,32.44 81.36,40.39 84.58,52.56 74,45.74 63.42,52.56 66.64,40.39 56.88,32.44 69.45,31.74" fill="#CE3449"/></svg></g><g fill="#20252A" transform="translate(17.5119 147.1106) scale(0.078001 -0.078001)"><path transform="translate(0 0)" d="M96 0H456V379L645 605L1028 0H1440L880 848L1419 1490H996L663 1082C594 996 525 911 456 825V1490H96Z"/><path transform="translate(1470 0)" d="M96 0H456V482H704C1049 482 1267 677 1267 986C1267 1295 1051 1490 706 1490H96ZM456 781V1192H681C825 1192 916 1113 916 986C916 860 825 781 681 781Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

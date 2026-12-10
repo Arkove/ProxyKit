@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Hungary · HU</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><rect x="0" y="0.0" width="240" height="25.35333333333333" fill="#CE3449"/><rect x="0" y="25.333333333333332" width="240" height="25.35333333333333" fill="#F3F0E8"/><rect x="0" y="50.666666666666664" width="240" height="25.35333333333333" fill="#26816C"/></g><g fill="#20252A" transform="translate(17.8087 143.9084) scale(0.074909 -0.074909)"><path transform="translate(0 0)" d="M96 0H456V605H1023V0H1383V1490H1023V911H456V1490H96Z"/><path transform="translate(1497 0)" d="M722 -24C1101 -24 1349 195 1349 524V1490H998V553C998 395 888 282 722 282C557 282 445 396 445 553V1490H94V524C94 195 341 -24 722 -24Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

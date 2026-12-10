@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · South Korea · KR</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><circle cx="120" cy="39" r="32" fill="#315D91"/><path d="M88 39A32 32 0 0 1 152 39Q136 12 120 39T88 39Z" fill="#CE3449"/><path d="M25 15L46 36" stroke="#272C30" stroke-width="6" fill="none"/><path d="M37 15L58 36" stroke="#272C30" stroke-width="6" fill="none"/><path d="M49 15L70 36" stroke="#272C30" stroke-width="6" fill="none"/><path d="M172 43L193 64" stroke="#272C30" stroke-width="6" fill="none"/><path d="M184 43L205 64" stroke="#272C30" stroke-width="6" fill="none"/><path d="M196 43L217 64" stroke="#272C30" stroke-width="6" fill="none"/></g><g fill="#20252A" transform="translate(17.6181 146.2863) scale(0.076894 -0.076894)"><path transform="translate(0 0)" d="M96 0H456V379L645 605L1028 0H1440L880 848L1419 1490H996L663 1082C594 996 525 911 456 825V1490H96Z"/><path transform="translate(1464 0)" d="M96 0H456V495H688L931 0H1311L1025 568C1181 649 1272 795 1272 986C1272 1295 1055 1490 710 1490H96ZM456 778V1195H685C830 1195 920 1113 920 986C920 860 830 778 686 778Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Latvia · LV</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><rect x="0" y="0" width="240" height="30" fill="#96384D"/><rect x="0" y="46" width="240" height="30" fill="#96384D"/></g><g fill="#20252A" transform="translate(17.2871 148.8557) scale(0.080343 -0.080343)"><path transform="translate(0 0)" d="M96 0H1116V306H456V1490H96Z"/><path transform="translate(1176 0)" d="M517 0H985L1484 1490H1095L894 835C848 676 802 509 754 332C704 509 656 676 607 835L398 1490H5Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

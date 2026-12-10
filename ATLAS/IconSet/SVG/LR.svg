@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Liberia · LR</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="15.25" fill="#CE3449"/><rect x="0" y="15.2" width="240" height="15.25" fill="#F3F0E8"/><rect x="0" y="30.4" width="240" height="15.25" fill="#CE3449"/><rect x="0" y="45.6" width="240" height="15.25" fill="#F3F0E8"/><rect x="0" y="60.8" width="240" height="15.25" fill="#CE3449"/><rect x="0" y="0" width="82" height="76" fill="#29466E"/><polygon points="41,11 47.82,28.61 66.68,29.66 52.04,41.59 56.87,59.84 41,49.61 25.13,59.84 29.96,41.59 15.32,29.66 34.18,28.61" fill="#F3F0E8"/></svg></g><g fill="#20252A" transform="translate(21.1386 150.5000) scale(0.082550 -0.082550)"><path transform="translate(0 0)" d="M96 0H1116V306H456V1490H96Z"/><path transform="translate(1182 0)" d="M96 0H456V495H688L931 0H1311L1025 568C1181 649 1272 795 1272 986C1272 1295 1055 1490 710 1490H96ZM456 778V1195H685C830 1195 920 1113 920 986C920 860 830 778 686 778Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Jersey · JE</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="76" fill="#F3F0E8"/><path d="M0 0L240 76" fill="none" stroke="#CE3449" stroke-width="17"/><path d="M0 76L240 0" fill="none" stroke="#CE3449" stroke-width="17"/><path d="M101 -4H139V18Q137 36 120 45Q103 36 101 18Z" fill="#CE3449"/><rect x="108" y="5" width="24" height="9" fill="#E8BC3B"/><circle cx="120" cy="26" r="8" fill="#E8BC3B"/></svg></g><g fill="#20252A" transform="translate(28.1692 148.6302) scale(0.081295 -0.081295)"><path transform="translate(0 0)" d="M559 -23C888 -23 1080 147 1080 453V1490H720V459C720 342 658 277 554 277C449 277 387 342 387 459V571H52V462C52 150 239 -23 559 -23Z"/><path transform="translate(1198 0)" d="M96 0H1206V306H456V600H1149V897H456V1184H1206V1490H96Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

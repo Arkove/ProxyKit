@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Kenya · KE</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><rect x="0" y="0.0" width="240" height="25.35333333333333" fill="#272C30"/><rect x="0" y="25.333333333333332" width="240" height="25.35333333333333" fill="#CE3449"/><rect x="0" y="50.666666666666664" width="240" height="25.35333333333333" fill="#26816C"/><rect x="0" y="23" width="240" height="4" fill="#F3F0E8"/><rect x="0" y="49" width="240" height="4" fill="#F3F0E8"/><path d="M120 4Q146 38 120 72Q94 38 120 4Z" fill="#272C30"/><path d="M120 11Q138 38 120 65Q102 38 120 11Z" fill="#CE3449"/><path d="M120 13L120 63" stroke="#F3F0E8" stroke-width="4" fill="none"/></g><g fill="#20252A" transform="translate(17.3170 148.6232) scale(0.080031 -0.080031)"><path transform="translate(0 0)" d="M96 0H456V379L645 605L1028 0H1440L880 848L1419 1490H996L663 1082C594 996 525 911 456 825V1490H96Z"/><path transform="translate(1464 0)" d="M96 0H1206V306H456V600H1149V897H456V1184H1206V1490H96Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

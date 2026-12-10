@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Jordan · JO</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="25.3833" fill="#20252A"/><rect x="0" y="25.3333" width="240" height="25.3833" fill="#F3F0E8"/><rect x="0" y="50.6667" width="240" height="25.3833" fill="#287D56"/><polygon points="0,0 100,38 0,76" fill="#CE3449"/><polygon points="33,26 35.34,33.13 42.38,30.52 38.26,36.8 44.7,40.67 37.22,41.37 38.21,48.81 33,43.4 27.79,48.81 28.78,41.37 21.3,40.67 27.74,36.8 23.62,30.52 30.66,33.13" fill="#F3F0E8"/></svg></g><g fill="#20252A" transform="translate(20.9161 147.5093) scale(0.078536 -0.078536)"><path transform="translate(0 0)" d="M559 -23C888 -23 1080 147 1080 453V1490H720V459C720 342 658 277 554 277C449 277 387 342 387 459V571H52V462C52 150 239 -23 559 -23Z"/><path transform="translate(1198 0)" d="M765 -24C1167 -24 1477 259 1477 744C1477 1230 1167 1514 765 1514C361 1514 52 1230 52 744C52 261 361 -24 765 -24ZM765 290C551 290 414 456 414 744C414 1033 551 1200 765 1200C978 1200 1115 1033 1115 744C1115 456 978 290 765 290Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

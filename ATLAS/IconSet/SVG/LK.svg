@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Sri Lanka · LK</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="76" fill="#852D4A"/><rect x="0" y="0" width="45" height="76" fill="#287D56"/><rect x="45" y="0" width="45" height="76" fill="#DC873D"/><rect x="90" y="0" width="6" height="76" fill="#E8BC3B"/><path d="M157 20L169 9L180 15L177 29L199 36L191 51L172 48L166 65L157 65L158 48L139 47L130 60L119 59L129 36L153 31Z" fill="#E8BC3B"/><path d="M193 48L207 12" fill="none" stroke="#E8BC3B" stroke-width="6"/></svg></g><g fill="#20252A" transform="translate(17.1710 149.7561) scale(0.081552 -0.081552)"><path transform="translate(0 0)" d="M96 0H1116V306H456V1490H96Z"/><path transform="translate(1182 0)" d="M96 0H456V379L645 605L1028 0H1440L880 848L1419 1490H996L663 1082C594 996 525 911 456 825V1490H96Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

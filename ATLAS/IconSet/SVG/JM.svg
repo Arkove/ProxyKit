@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Jamaica · JM</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="76" fill="#20252A"/><polygon points="0,0 240,0 120,38" fill="#287D56"/><polygon points="0,76 240,76 120,38" fill="#287D56"/><path d="M0 0L240 76" fill="none" stroke="#E8BC3B" stroke-width="18"/><path d="M0 76L240 0" fill="none" stroke="#E8BC3B" stroke-width="18"/></svg></g><g fill="#20252A" transform="translate(21.3202 140.9069) scale(0.070766 -0.070766)"><path transform="translate(0 0)" d="M559 -23C888 -23 1080 147 1080 453V1490H720V459C720 342 658 277 554 277C449 277 387 342 387 459V571H52V462C52 150 239 -23 559 -23Z"/><path transform="translate(1198 0)" d="M96 0H449V645C449 743 442 922 438 1093C487 919 537 741 568 645L786 0H1077L1291 645C1323 745 1374 932 1424 1113C1420 936 1412 747 1412 645V0H1765V1490H1232L1042 905C1014 810 969 646 932 505C895 646 849 810 820 905L628 1490H96Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

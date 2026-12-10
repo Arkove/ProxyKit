@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Liechtenstein · LI</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><rect x="0" y="0.0" width="240" height="38.02" fill="#29466E"/><rect x="0" y="38.0" width="240" height="38.02" fill="#CE3449"/><path d="M36 14L42 31H62L68 14L78 24L70 39H34L26 24Z" fill="#E4AF43"/></g><g fill="#20252A" transform="translate(56.6765 150.5000) scale(0.082550 -0.082550)"><path transform="translate(0 0)" d="M96 0H1116V306H456V1490H96Z"/><path transform="translate(1176 0)" d="M456 1490H96V0H456Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

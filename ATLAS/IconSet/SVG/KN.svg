@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · St. Kitts &amp; Nevis · KN</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="76" fill="#CE3449"/><polygon points="0,0 240,0 0,76" fill="#287D56"/><path d="M0 76L240 0" fill="none" stroke="#E8BC3B" stroke-width="44"/><path d="M0 76L240 0" fill="none" stroke="#20252A" stroke-width="34"/><polygon points="74,40 77.29,48.48 86.36,48.98 79.32,54.73 81.64,63.52 74,58.59 66.36,63.52 68.68,54.73 61.64,48.98 70.71,48.48" fill="#F3F0E8"/><polygon points="166,10 169.29,18.48 178.36,18.98 171.32,24.73 173.64,33.52 166,28.59 158.36,33.52 160.68,24.73 153.64,18.98 162.71,18.48" fill="#F3F0E8"/></svg></g><g fill="#20252A" transform="translate(17.8761 144.2846) scale(0.074207 -0.074207)"><path transform="translate(0 0)" d="M96 0H456V379L645 605L1028 0H1440L880 848L1419 1490H996L663 1082C594 996 525 911 456 825V1490H96Z"/><path transform="translate(1470 0)" d="M96 0H456V621C456 683 455 806 450 951C527 811 598 689 641 620L1029 0H1402V1490H1042V844C1042 777 1044 656 1047 538C989 645 926 757 891 813L468 1490H96Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>
