@@ -1,0 +1,136 @@
+{
+  "source": "https://raw.githubusercontent.com/Koolson/Qure/master/Other/QureColor.json",
+  "note": "Only confirmed region letter icons are mapped. Do not overwrite Qure names AI, CC, LA or non-region icons.",
+  "icons": [
+    {
+      "code": "AR",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/AR.png",
+      "atlas_path": "IconSet/Color/AR.png"
+    },
+    {
+      "code": "AU",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/AU.png",
+      "atlas_path": "IconSet/Color/AU.png"
+    },
+    {
+      "code": "BR",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/BR.png",
+      "atlas_path": "IconSet/Color/BR.png"
+    },
+    {
+      "code": "CA",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/CA.png",
+      "atlas_path": "IconSet/Color/CA.png"
+    },
+    {
+      "code": "CN",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/CN.png",
+      "atlas_path": "IconSet/Color/CN.png"
+    },
+    {
+      "code": "DE",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/DE.png",
+      "atlas_path": "IconSet/Color/DE.png"
+    },
+    {
+      "code": "EG",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/EG.png",
+      "atlas_path": "IconSet/Color/EG.png"
+    },
+    {
+      "code": "EU",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/EU.png",
+      "atlas_path": "IconSet/Color/EU.png"
+    },
+    {
+      "code": "FI",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/FI.png",
+      "atlas_path": "IconSet/Color/FI.png"
+    },
+    {
+      "code": "FR",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/FR.png",
+      "atlas_path": "IconSet/Color/FR.png"
+    },
+    {
+      "code": "HK",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/HK.png",
+      "atlas_path": "IconSet/Color/HK.png"
+    },
+    {
+      "code": "IN",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/IN.png",
+      "atlas_path": "IconSet/Color/IN.png"
+    },
+    {
+      "code": "JP",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/JP.png",
+      "atlas_path": "IconSet/Color/JP.png"
+    },
+    {
+      "code": "KR",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/KR.png",
+      "atlas_path": "IconSet/Color/KR.png"
+    },
+    {
+      "code": "MO",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/MO.png",
+      "atlas_path": "IconSet/Color/MO.png"
+    },
+    {
+      "code": "MY",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/MY.png",
+      "atlas_path": "IconSet/Color/MY.png"
+    },
+    {
+      "code": "PH",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/PH.png",
+      "atlas_path": "IconSet/Color/PH.png"
+    },
+    {
+      "code": "RU",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/RU.png",
+      "atlas_path": "IconSet/Color/RU.png"
+    },
+    {
+      "code": "SG",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/SG.png",
+      "atlas_path": "IconSet/Color/SG.png"
+    },
+    {
+      "code": "TH",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TH.png",
+      "atlas_path": "IconSet/Color/TH.png"
+    },
+    {
+      "code": "TR",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TR.png",
+      "atlas_path": "IconSet/Color/TR.png"
+    },
+    {
+      "code": "TW",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TW.png",
+      "atlas_path": "IconSet/Color/TW.png"
+    },
+    {
+      "code": "UA",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/UA.png",
+      "atlas_path": "IconSet/Color/UA.png"
+    },
+    {
+      "code": "UK",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/UK.png",
+      "atlas_path": "IconSet/Color/UK.png"
+    },
+    {
+      "code": "UN",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/UN.png",
+      "atlas_path": "IconSet/Color/UN.png"
+    },
+    {
+      "code": "US",
+      "qure_url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/US.png",
+      "atlas_path": "IconSet/Color/US.png"
+    }
+  ]
+}

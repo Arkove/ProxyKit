@@ -1,0 +1,33 @@
+{
+  "version": "2.0",
+  "iso_codes": 249,
+  "iso_covered": 249,
+  "extra_codes": [
+    "EU",
+    "UK",
+    "UN",
+    "XK"
+  ],
+  "file_aliases": {
+    "GB": "UK"
+  },
+  "unique_designs": 252,
+  "png_count": 253,
+  "svg_count": 253,
+  "new_designs": 181,
+  "preserved_v1_png_svg_files": 144,
+  "qure_confirmed_letter_codes": 26,
+  "png_dimensions": "256×256 RGBA",
+  "checks": [
+    "ISO set equality",
+    "one-to-one PNG/SVG filenames",
+    "XML parsing and no text/image/external references",
+    "transparent 8px margin",
+    "dark lettering visibility at 24px",
+    "new SVG-to-PNG pixel equality",
+    "v1 files byte-identical",
+    "only intended GB/UK duplicate",
+    "24/32 px light and dark contact sheets generated"
+  ],
+  "visual_review": "Full contact sheets and selected expansion inspected; not tested in Egern app. Flag-inspired art is stylized, not an authoritative flag database."
+}

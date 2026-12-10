@@ -1,0 +1,907 @@
+{
+  "AD": {
+    "motif": "Blue–gold–red with heraldic shield",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#29466E\"/><rect x=\"80\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#E8BC3B\"/><rect x=\"160\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#CE3449\"/><path d=\"M101 14H139V36Q137 54 120 63Q103 54 101 36Z\" fill=\"#CE3449\"/><rect x=\"108\" y=\"23\" width=\"24\" height=\"9\" fill=\"#E8BC3B\"/><circle cx=\"120\" cy=\"44\" r=\"8\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "AF": {
+    "motif": "Historical black–red–green palette; abstract arch",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#20252A\"/><rect x=\"80\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#CE3449\"/><rect x=\"160\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#287D56\"/><path d=\"M95 60V34Q120 5 145 34V60H133V37Q120 20 107 37V60Z\" fill=\"#F3F0E8\"/>",
+    "reference_type": "historical palette; flag status disputed"
+  },
+  "AL": {
+    "motif": "Red field and paired eagle wings",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><path d=\"M84 23Q105 17 120 37Q135 17 156 23L132 46L120 57L108 46Z\" fill=\"#20252A\"/><polygon points=\"110,30 106,12 120,20 134,12 130,30 120,44\" fill=\"#20252A\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "AM": {
+    "motif": "Red, blue and apricot offset bands",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#CE3449\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#376AA0\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#DC873D\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "AX": {
+    "motif": "Nordic cross: red inside gold",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#376AA0\"/><rect x=\"65.5\" y=\"0\" width=\"21\" height=\"76\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"27.5\" width=\"240\" height=\"21\" fill=\"#E8BC3B\"/><rect x=\"71\" y=\"0\" width=\"10\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"33\" width=\"240\" height=\"10\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "AZ": {
+    "motif": "Turquoise, red and green with crescent and eight-point star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#48A6A8\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#CE3449\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#287D56\"/><rect x=\"76\" y=\"0\" width=\"90\" height=\"76\" fill=\"#CE3449\"/><circle cx=\"107\" cy=\"38\" r=\"23\" fill=\"#F3F0E8\"/><circle cx=\"116.66\" cy=\"35.24\" r=\"18.86\" fill=\"#CE3449\"/><polygon points=\"146,26 148.07,33.01 154.49,29.51 150.99,35.93 158,38 150.99,40.07 154.49,46.49 148.07,42.99 146,50 143.93,42.99 137.51,46.49 141.01,40.07 134,38 141.01,35.93 137.51,29.51 143.93,33.01\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "BA": {
+    "motif": "Gold diagonal and white stars on blue",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><polygon points=\"82,0 215,0 215,76\" fill=\"#E8BC3B\"/><polygon points=\"65,-1 67.27,4.87 73.56,5.22 68.68,9.2 70.29,15.28 65,11.87 59.71,15.28 61.32,9.2 56.44,5.22 62.73,4.87\" fill=\"#F3F0E8\"/><polygon points=\"89,15 91.27,20.87 97.56,21.22 92.68,25.2 94.29,31.28 89,27.87 83.71,31.28 85.32,25.2 80.44,21.22 86.73,20.87\" fill=\"#F3F0E8\"/><polygon points=\"113,31 115.27,36.87 121.56,37.22 116.68,41.2 118.29,47.28 113,43.87 107.71,47.28 109.32,41.2 104.44,37.22 110.73,36.87\" fill=\"#F3F0E8\"/><polygon points=\"137,47 139.27,52.87 145.56,53.22 140.68,57.2 142.29,63.28 137,59.87 131.71,63.28 133.32,57.2 128.44,53.22 134.73,52.87\" fill=\"#F3F0E8\"/><polygon points=\"161,63 163.27,68.87 169.56,69.22 164.68,73.2 166.29,79.28 161,75.87 155.71,79.28 157.32,73.2 152.44,69.22 158.73,68.87\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "BH": {
+    "motif": "Red field and five white serrations",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><polygon points=\"0,0 64,0 86,7.6 64,15.2 86,22.8 64,30.4 86,38 64,45.6 86,53.2 64,60.8 86,68.4 64,76 0,76\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "BN": {
+    "motif": "Gold field, black and white diagonal, red crest abstraction",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#E8BC3B\"/><polygon points=\"0,0 240,0 240,76\" fill=\"#E8BC3B\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"33\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#20252A\" stroke-width=\"23\"/><path d=\"M135 13H173V35Q171 53 154 62Q137 53 135 35Z\" fill=\"#CE3449\"/><rect x=\"142\" y=\"22\" width=\"24\" height=\"9\" fill=\"#E8BC3B\"/><circle cx=\"154\" cy=\"43\" r=\"8\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "BT": {
+    "motif": "Gold and orange diagonal with white dragon abstraction",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#DC873D\"/><polygon points=\"0,0 240,0 0,76\" fill=\"#E8BC3B\"/><path d=\"M70 48L96 21L120 38L143 14L162 30L181 17L172 44L149 42L127 63L105 47L88 63Z\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "BY": {
+    "motif": "Red–green field and woven white ornament",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"51\" fill=\"#CE3449\"/><rect x=\"0\" y=\"51\" width=\"240\" height=\"25\" fill=\"#287D56\"/><rect x=\"0\" y=\"0\" width=\"49\" height=\"76\" fill=\"#F3F0E8\"/><polygon points=\"12,9 24,-1 36,9 24,19\" fill=\"#CE3449\"/><polygon points=\"12,29 24,19 36,29 24,39\" fill=\"#CE3449\"/><polygon points=\"12,49 24,39 36,49 24,59\" fill=\"#CE3449\"/><polygon points=\"12,69 24,59 36,69 24,79\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "GE": {
+    "motif": "Central red cross and four smaller crosses",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"110.5\" y=\"0\" width=\"19\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"28.5\" width=\"240\" height=\"19\" fill=\"#CE3449\"/><rect x=\"43\" y=\"14.5\" width=\"20\" height=\"5\" fill=\"#CE3449\"/><rect x=\"50.5\" y=\"7\" width=\"5\" height=\"20\" fill=\"#CE3449\"/><rect x=\"177\" y=\"14.5\" width=\"20\" height=\"5\" fill=\"#CE3449\"/><rect x=\"184.5\" y=\"7\" width=\"5\" height=\"20\" fill=\"#CE3449\"/><rect x=\"43\" y=\"56.5\" width=\"20\" height=\"5\" fill=\"#CE3449\"/><rect x=\"50.5\" y=\"49\" width=\"5\" height=\"20\" fill=\"#CE3449\"/><rect x=\"177\" y=\"56.5\" width=\"20\" height=\"5\" fill=\"#CE3449\"/><rect x=\"184.5\" y=\"49\" width=\"5\" height=\"20\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "IQ": {
+    "motif": "Red–white–black bands with green geometric accent",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#CE3449\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#20252A\"/><rect x=\"84\" y=\"31\" width=\"72\" height=\"5\" fill=\"#287D56\"/><rect x=\"108\" y=\"23\" width=\"7\" height=\"18\" fill=\"#287D56\"/>",
+    "reference_type": "flag palette; text intentionally abstracted"
+  },
+  "IR": {
+    "motif": "Green–white–red with abstract central emblem",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#287D56\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#CE3449\"/><path d=\"M120 18Q100 30 115 54Q93 44 102 26L93 21Q84 49 115 60H125Q156 49 147 21L138 26Q147 44 125 54Q140 30 120 18Z\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "JO": {
+    "motif": "Black–white–green with red triangle and star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#20252A\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#287D56\"/><polygon points=\"0,0 100,38 0,76\" fill=\"#CE3449\"/><polygon points=\"33,26 35.34,33.13 42.38,30.52 38.26,36.8 44.7,40.67 37.22,41.37 38.21,48.81 33,43.4 27.79,48.81 28.78,41.37 21.3,40.67 27.74,36.8 23.62,30.52 30.66,33.13\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "KG": {
+    "motif": "Red field and golden sun with tunduk-inspired crossing",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><polygon points=\"126,6 130.56,15.09 138.25,8.44 138.98,18.58 148.63,15.37 145.42,25.02 155.56,25.75 148.91,33.44 158,38 148.91,42.56 155.56,50.25 145.42,50.98 148.63,60.63 138.98,57.42 138.25,67.56 130.56,60.91 126,70 121.44,60.91 113.75,67.56 113.02,57.42 103.37,60.63 106.58,50.98 96.44,50.25 103.09,42.56 94,38 103.09,33.44 96.44,25.75 106.58,25.02 103.37,15.37 113.02,18.58 113.75,8.44 121.44,15.09\" fill=\"#E8BC3B\"/><circle cx=\"126\" cy=\"38\" r=\"17.92\" fill=\"#E8BC3B\"/><circle cx=\"126\" cy=\"38\" r=\"15\" fill=\"#CE3449\"/><path d=\"M116 29L136 47\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"4\"/><path d=\"M136 29L116 47\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"4\"/><circle cx=\"126\" cy=\"38\" r=\"15\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"3\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "KH": {
+    "motif": "Blue–red–blue and temple silhouette",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#29466E\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#CE3449\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#29466E\"/><rect x=\"74\" y=\"0\" width=\"92\" height=\"76\" fill=\"#CE3449\"/><path d=\"M76 64H164V56H155V40H145V29L138 16L131 29V40H128V25L120 9L112 25V40H109V29L102 16L95 29V40H85V56H76Z\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "KP": {
+    "motif": "Red central band and star in a white disc",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><rect x=\"0\" y=\"13\" width=\"240\" height=\"50\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"18\" width=\"240\" height=\"40\" fill=\"#CE3449\"/><circle cx=\"74\" cy=\"38\" r=\"26\" fill=\"#F3F0E8\"/><polygon points=\"74,20 78.55,31.74 91.12,32.44 81.36,40.39 84.58,52.56 74,45.74 63.42,52.56 66.64,40.39 56.88,32.44 69.45,31.74\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "KW": {
+    "motif": "Green–white–red and black trapezoid",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#287D56\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#CE3449\"/><polygon points=\"0,0 74,0 101,24 101,52 74,76 0,76\" fill=\"#20252A\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "LA": {
+    "motif": "Red–blue–red with large white disc",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"16\" width=\"240\" height=\"44\" fill=\"#29466E\"/><circle cx=\"120\" cy=\"38\" r=\"22\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "LB": {
+    "motif": "Red bars and geometric cedar",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"0\" width=\"240\" height=\"14\" fill=\"#CE3449\"/><rect x=\"0\" y=\"62\" width=\"240\" height=\"14\" fill=\"#CE3449\"/><path d=\"M120 7L132 20H126L144 33H135L156 47H130V65H110V47H84L105 33H96L114 20H108Z\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "LK": {
+    "motif": "Green and orange leading bars, maroon lion abstraction",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#852D4A\"/><rect x=\"0\" y=\"0\" width=\"45\" height=\"76\" fill=\"#287D56\"/><rect x=\"45\" y=\"0\" width=\"45\" height=\"76\" fill=\"#DC873D\"/><rect x=\"90\" y=\"0\" width=\"6\" height=\"76\" fill=\"#E8BC3B\"/><path d=\"M157 20L169 9L180 15L177 29L199 36L191 51L172 48L166 65L157 65L158 48L139 47L130 60L119 59L129 36L153 31Z\" fill=\"#E8BC3B\"/><path d=\"M193 48L207 12\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"6\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "MC": {
+    "motif": "Red over warm white",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"43\" fill=\"#CE3449\"/><rect x=\"0\" y=\"43\" width=\"240\" height=\"33\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "MD": {
+    "motif": "Blue–gold–red with simplified eagle and shield",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#29466E\"/><rect x=\"80\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#E8BC3B\"/><rect x=\"160\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#CE3449\"/><path d=\"M84 13Q105 7 120 27Q135 7 156 13L132 36L120 47L108 36Z\" fill=\"#8D6A43\"/><path d=\"M101 20H139V42Q137 60 120 69Q103 60 101 42Z\" fill=\"#29466E\"/><rect x=\"108\" y=\"29\" width=\"24\" height=\"9\" fill=\"#CE3449\"/><circle cx=\"120\" cy=\"50\" r=\"8\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "ME": {
+    "motif": "Crimson and gold with heraldic bird",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#E8BC3B\"/><rect x=\"6\" y=\"7\" width=\"228\" height=\"62\" fill=\"#CE3449\"/><path d=\"M84 21Q105 15 120 35Q135 15 156 21L132 44L120 55L108 44Z\" fill=\"#E8BC3B\"/><path d=\"M101 21H139V43Q137 61 120 70Q103 61 101 43Z\" fill=\"#29466E\"/><rect x=\"108\" y=\"30\" width=\"24\" height=\"9\" fill=\"#E8BC3B\"/><circle cx=\"120\" cy=\"51\" r=\"8\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "MK": {
+    "motif": "Golden sun and radiating wedges",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><polygon points=\"120,38 299.271,21.8219 299.271,54.1781\" fill=\"#E8BC3B\"/><polygon points=\"120,38 258.204,153.324 235.324,176.204\" fill=\"#E8BC3B\"/><polygon points=\"120,38 136.178,217.271 103.822,217.271\" fill=\"#E8BC3B\"/><polygon points=\"120,38 4.67558,176.204 -18.2038,153.324\" fill=\"#E8BC3B\"/><polygon points=\"120,38 -59.2715,54.1781 -59.2715,21.8219\" fill=\"#E8BC3B\"/><polygon points=\"120,38 -18.2038,-77.3244 4.67558,-100.204\" fill=\"#E8BC3B\"/><polygon points=\"120,38 103.822,-141.271 136.178,-141.271\" fill=\"#E8BC3B\"/><polygon points=\"120,38 235.324,-100.204 258.204,-77.3244\" fill=\"#E8BC3B\"/><circle cx=\"120\" cy=\"38\" r=\"21\" fill=\"#CE3449\"/><circle cx=\"120\" cy=\"38\" r=\"16\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "MM": {
+    "motif": "Yellow–green–red with large white star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#287D56\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#CE3449\"/><polygon points=\"120,7 128.09,27.87 150.43,29.11 133.09,43.25 138.81,64.89 120,52.76 101.19,64.89 106.91,43.25 89.57,29.11 111.91,27.87\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "MN": {
+    "motif": "Red–blue–red and geometric Soyombo reference",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#CE3449\"/><rect x=\"80\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#376AA0\"/><rect x=\"160\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#CE3449\"/><circle cx=\"39\" cy=\"21\" r=\"9\" fill=\"#E8BC3B\"/><rect x=\"31\" y=\"36\" width=\"16\" height=\"17\" fill=\"#E8BC3B\"/><rect x=\"25\" y=\"56\" width=\"28\" height=\"7\" fill=\"#E8BC3B\"/><polygon points=\"27,9 39,0 51,9\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "NP": {
+    "motif": "Two crimson pennants with blue edge, moon and sun",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#F3F0E8\"/><polygon points=\"11,0 115,33 62,33 142,76 11,76\" fill=\"#29466E\"/><polygon points=\"18,4 94,30 46,30 124,71 18,71\" fill=\"#CE3449\"/><circle cx=\"43\" cy=\"19\" r=\"10\" fill=\"#F3F0E8\"/><circle cx=\"47.2\" cy=\"17.8\" r=\"8.2\" fill=\"#CE3449\"/><polygon points=\"57,42 59.27,45.54 63,43.61 63.19,47.81 67.39,48 65.46,51.73 69,54 65.46,56.27 67.39,60 63.19,60.19 63,64.39 59.27,62.46 57,66 54.73,62.46 51,64.39 50.81,60.19 46.61,60 48.54,56.27 45,54 48.54,51.73 46.61,48 50.81,47.81 51,43.61 54.73,45.54\" fill=\"#F3F0E8\"/><circle cx=\"57\" cy=\"54\" r=\"6.72\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "OM": {
+    "motif": "Red leading panel with white–red–green bands",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#CE3449\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#287D56\"/><rect x=\"0\" y=\"0\" width=\"74\" height=\"76\" fill=\"#CE3449\"/><path d=\"M24 22L50 53\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"6\"/><path d=\"M50 22L24 53\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"6\"/><rect x=\"30\" y=\"12\" width=\"14\" height=\"8\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "PS": {
+    "motif": "Black–white–green and red triangle",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#20252A\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#287D56\"/><polygon points=\"0,0 106,38 0,76\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "QA": {
+    "motif": "Maroon and white serrations",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#852D4A\"/><polygon points=\"0,0 76,0 100,4.22 76,8.44 100,12.67 76,16.89 100,21.11 76,25.33 100,29.56 76,33.78 100,38 76,42.22 100,46.44 76,50.67 100,54.89 76,59.11 100,63.33 76,67.56 100,71.78 76,76 0,76\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "RS": {
+    "motif": "Red–blue–white with shield",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#CE3449\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#29466E\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#F3F0E8\"/><path d=\"M66 13H104V35Q102 53 85 62Q68 53 66 35Z\" fill=\"#CE3449\"/><rect x=\"73\" y=\"22\" width=\"24\" height=\"9\" fill=\"#F3F0E8\"/><circle cx=\"85\" cy=\"43\" r=\"8\" fill=\"#F3F0E8\"/><path d=\"M49 19Q70 13 85 33Q100 13 121 19L97 42L85 53L73 42Z\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "SY": {
+    "motif": "Green–white–black with three red stars (2025)",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#287D56\"/><rect x=\"0\" y=\"20\" width=\"240\" height=\"36\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"56\" width=\"240\" height=\"20\" fill=\"#20252A\"/><polygon points=\"78,23 81.79,32.78 92.27,33.36 84.13,39.99 86.82,50.14 78,44.45 69.18,50.14 71.87,39.99 63.73,33.36 74.21,32.78\" fill=\"#CE3449\"/><polygon points=\"120,23 123.79,32.78 134.27,33.36 126.13,39.99 128.82,50.14 120,44.45 111.18,50.14 113.87,39.99 105.73,33.36 116.21,32.78\" fill=\"#CE3449\"/><polygon points=\"162,23 165.79,32.78 176.27,33.36 168.13,39.99 170.82,50.14 162,44.45 153.18,50.14 155.87,39.99 147.73,33.36 158.21,32.78\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "TJ": {
+    "motif": "Red–white–green and golden crown",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"20\" width=\"240\" height=\"36\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"56\" width=\"240\" height=\"20\" fill=\"#287D56\"/><path d=\"M96 45L96 31L108 38L120 24L132 38L144 31V45Z\" fill=\"#E8BC3B\"/><rect x=\"98\" y=\"48\" width=\"44\" height=\"5\" fill=\"#E8BC3B\"/><polygon points=\"101,12 102.26,15.26 105.76,15.45 103.04,17.66 103.94,21.05 101,19.15 98.06,21.05 98.96,17.66 96.24,15.45 99.74,15.26\" fill=\"#E8BC3B\"/><polygon points=\"120,12 121.26,15.26 124.76,15.45 122.04,17.66 122.94,21.05 120,19.15 117.06,21.05 117.96,17.66 115.24,15.45 118.74,15.26\" fill=\"#E8BC3B\"/><polygon points=\"139,12 140.26,15.26 143.76,15.45 141.04,17.66 141.94,21.05 139,19.15 136.06,21.05 136.96,17.66 134.24,15.45 137.74,15.26\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "TL": {
+    "motif": "Red with yellow and dark triangles and white star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><polygon points=\"0,0 139,38 0,76\" fill=\"#E8BC3B\"/><polygon points=\"0,0 94,38 0,76\" fill=\"#20252A\"/><polygon points=\"31,23 34.79,32.78 45.27,33.36 37.13,39.99 39.82,50.14 31,44.45 22.18,50.14 24.87,39.99 16.73,33.36 27.21,32.78\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "TM": {
+    "motif": "Green, carpet-red panel and white crescent",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#287D56\"/><rect x=\"0\" y=\"0\" width=\"56\" height=\"76\" fill=\"#852D4A\"/><polygon points=\"11,11 28,3 45,11 28,19\" fill=\"#E8BC3B\"/><polygon points=\"11,29 28,21 45,29 28,37\" fill=\"#E8BC3B\"/><polygon points=\"11,47 28,39 45,47 28,55\" fill=\"#E8BC3B\"/><polygon points=\"11,65 28,57 45,65 28,73\" fill=\"#E8BC3B\"/><circle cx=\"103\" cy=\"36\" r=\"24\" fill=\"#F3F0E8\"/><circle cx=\"113.08\" cy=\"33.12\" r=\"19.68\" fill=\"#287D56\"/><polygon points=\"143,32 145.02,37.22 150.61,37.53 146.27,41.06 147.7,46.47 143,43.44 138.3,46.47 139.73,41.06 135.39,37.53 140.98,37.22\" fill=\"#F3F0E8\"/><polygon points=\"165,32 167.02,37.22 172.61,37.53 168.27,41.06 169.7,46.47 165,43.44 160.3,46.47 161.73,41.06 157.39,37.53 162.98,37.22\" fill=\"#F3F0E8\"/><polygon points=\"187,32 189.02,37.22 194.61,37.53 190.27,41.06 191.7,46.47 187,43.44 182.3,46.47 183.73,41.06 179.39,37.53 184.98,37.22\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "UZ": {
+    "motif": "Blue–white–green with red separators and crescent",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#376AA0\"/><rect x=\"0\" y=\"23\" width=\"240\" height=\"30\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"53\" width=\"240\" height=\"23\" fill=\"#287D56\"/><rect x=\"0\" y=\"21\" width=\"240\" height=\"3\" fill=\"#CE3449\"/><rect x=\"0\" y=\"52\" width=\"240\" height=\"3\" fill=\"#CE3449\"/><circle cx=\"29\" cy=\"11\" r=\"9\" fill=\"#F3F0E8\"/><circle cx=\"32.78\" cy=\"9.92\" r=\"7.38\" fill=\"#376AA0\"/><polygon points=\"50,6 51.26,9.26 54.76,9.45 52.04,11.66 52.94,15.05 50,13.15 47.06,15.05 47.96,11.66 45.24,9.45 48.74,9.26\" fill=\"#F3F0E8\"/><polygon points=\"64,6 65.26,9.26 68.76,9.45 66.04,11.66 66.94,15.05 64,13.15 61.06,15.05 61.96,11.66 59.24,9.45 62.74,9.26\" fill=\"#F3F0E8\"/><polygon points=\"78,6 79.26,9.26 82.76,9.45 80.04,11.66 80.94,15.05 78,13.15 75.06,15.05 75.96,11.66 73.24,9.45 76.74,9.26\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "VA": {
+    "motif": "Gold and white with crossed-key abstraction",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#F3F0E8\"/><polygon points=\"0,0 116,0 116,76 0,76\" fill=\"#E8BC3B\"/><path d=\"M162 19L201 57\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"7\"/><path d=\"M201 19L162 57\" fill=\"none\" stroke=\"#8D6A43\" stroke-width=\"7\"/><circle cx=\"162\" cy=\"18\" r=\"8\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"5\"/><circle cx=\"201\" cy=\"18\" r=\"8\" fill=\"none\" stroke=\"#8D6A43\" stroke-width=\"5\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "YE": {
+    "motif": "Red, white and black horizontal fields",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#CE3449\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#20252A\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "XK": {
+    "motif": "Gold outline-like landform and six white stars",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><polygon points=\"92,29 108,19 131,23 142,35 134,46 146,61 112,63 104,49 88,44\" fill=\"#E8BC3B\"/><polygon points=\"65,3 66.77,7.56 71.66,7.84 67.86,10.93 69.11,15.66 65,13.01 60.89,15.66 62.14,10.93 58.34,7.84 63.23,7.56\" fill=\"#F3F0E8\"/><polygon points=\"87,3 88.77,7.56 93.66,7.84 89.86,10.93 91.11,15.66 87,13.01 82.89,15.66 84.14,10.93 80.34,7.84 85.23,7.56\" fill=\"#F3F0E8\"/><polygon points=\"109,3 110.77,7.56 115.66,7.84 111.86,10.93 113.11,15.66 109,13.01 104.89,15.66 106.14,10.93 102.34,7.84 107.23,7.56\" fill=\"#F3F0E8\"/><polygon points=\"131,3 132.77,7.56 137.66,7.84 133.86,10.93 135.11,15.66 131,13.01 126.89,15.66 128.14,10.93 124.34,7.84 129.23,7.56\" fill=\"#F3F0E8\"/><polygon points=\"153,3 154.77,7.56 159.66,7.84 155.86,10.93 157.11,15.66 153,13.01 148.89,15.66 150.14,10.93 146.34,7.84 151.23,7.56\" fill=\"#F3F0E8\"/><polygon points=\"175,3 176.77,7.56 181.66,7.84 177.86,10.93 179.11,15.66 175,13.01 170.89,15.66 172.14,10.93 168.34,7.84 173.23,7.56\" fill=\"#F3F0E8\"/>",
+    "reference_type": "non-ISO extension; flag-inspired"
+  },
+  "AO": {
+    "motif": "Red–black with golden gear and star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"38.05\" fill=\"#CE3449\"/><rect x=\"0\" y=\"38\" width=\"240\" height=\"38.05\" fill=\"#20252A\"/><circle cx=\"126\" cy=\"39\" r=\"21\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"8\"/><path d=\"M106 56L148 17\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"7\"/><polygon points=\"126,7 128.53,13.52 135.51,13.91 130.09,18.33 131.88,25.09 126,21.3 120.12,25.09 121.91,18.33 116.49,13.91 123.47,13.52\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "BF": {
+    "motif": "Red and green with gold star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"38.05\" fill=\"#CE3449\"/><rect x=\"0\" y=\"38\" width=\"240\" height=\"38.05\" fill=\"#287D56\"/><polygon points=\"120,12 126.57,28.96 144.73,29.97 130.63,41.45 135.28,59.03 120,49.18 104.72,59.03 109.37,41.45 95.27,29.97 113.43,28.96\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "BI": {
+    "motif": "Red/green saltire and three red stars",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#287D56\"/><polygon points=\"0,0 240,0 120,38\" fill=\"#CE3449\"/><polygon points=\"0,76 240,76 120,38\" fill=\"#CE3449\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"15\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"15\"/><circle cx=\"120\" cy=\"38\" r=\"29\" fill=\"#F3F0E8\"/><polygon points=\"120,14 121.94,19.65 127.79,18.5 123.87,23 127.79,27.5 121.94,26.35 120,32 118.06,26.35 112.21,27.5 116.13,23 112.21,18.5 118.06,19.65\" fill=\"#CE3449\"/><polygon points=\"105,37 106.94,42.65 112.79,41.5 108.87,46 112.79,50.5 106.94,49.35 105,55 103.06,49.35 97.21,50.5 101.13,46 97.21,41.5 103.06,42.65\" fill=\"#CE3449\"/><polygon points=\"135,37 136.94,42.65 142.79,41.5 138.87,46 142.79,50.5 136.94,49.35 135,55 133.06,49.35 127.21,50.5 131.13,46 127.21,41.5 133.06,42.65\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "BJ": {
+    "motif": "Green leading field, yellow above red",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"38.05\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"38\" width=\"240\" height=\"38.05\" fill=\"#CE3449\"/><rect x=\"0\" y=\"0\" width=\"89\" height=\"76\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "BW": {
+    "motif": "Light blue with black stripe edged in white",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#5C9EC3\"/><rect x=\"0\" y=\"25\" width=\"240\" height=\"26\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"31\" width=\"240\" height=\"14\" fill=\"#20252A\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "CD": {
+    "motif": "Blue, gold star, red diagonal outlined gold",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#376AA0\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"32\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"22\"/><polygon points=\"36,5 40.3,16.09 52.17,16.75 42.95,24.26 45.99,35.75 36,29.31 26.01,35.75 29.05,24.26 19.83,16.75 31.7,16.09\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "CF": {
+    "motif": "Blue–white–green–gold, intersecting red band",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"19.05\" fill=\"#376AA0\"/><rect x=\"0\" y=\"19\" width=\"240\" height=\"19.05\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"38\" width=\"240\" height=\"19.05\" fill=\"#287D56\"/><rect x=\"0\" y=\"57\" width=\"240\" height=\"19.05\" fill=\"#E8BC3B\"/><rect x=\"103\" y=\"0\" width=\"34\" height=\"76\" fill=\"#CE3449\"/><polygon points=\"37,0 39.27,5.87 45.56,6.22 40.68,10.2 42.29,16.28 37,12.87 31.71,16.28 33.32,10.2 28.44,6.22 34.73,5.87\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "CG": {
+    "motif": "Green and red separated by golden diagonal",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><polygon points=\"0,0 240,0 0,76\" fill=\"#287D56\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"35\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "CI": {
+    "motif": "Orange–white–green vertical composition",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#DC873D\"/><rect x=\"80\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"160\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "CM": {
+    "motif": "Green–red–gold vertical fields with gold star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#287D56\"/><rect x=\"80\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#CE3449\"/><rect x=\"160\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#E8BC3B\"/><polygon points=\"120,13 126.32,29.3 143.78,30.27 130.22,41.32 134.69,58.23 120,48.75 105.31,58.23 109.78,41.32 96.22,30.27 113.68,29.3\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "CV": {
+    "motif": "Deep blue, white/red stripes and golden star circle",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><rect x=\"0\" y=\"43\" width=\"240\" height=\"19\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"49\" width=\"240\" height=\"7\" fill=\"#CE3449\"/><polygon points=\"105,32.5 106.39,36.09 110.23,36.3 107.25,38.73 108.23,42.45 105,40.37 101.77,42.45 102.75,38.73 99.77,36.3 103.61,36.09\" fill=\"#E8BC3B\"/><polygon points=\"99.84,48.37 101.23,51.96 105.07,52.17 102.09,54.6 103.08,58.32 99.84,56.24 96.61,58.32 97.59,54.6 94.61,52.17 98.45,51.96\" fill=\"#E8BC3B\"/><polygon points=\"86.34,58.18 87.73,61.77 91.57,61.98 88.59,64.41 89.58,68.13 86.34,66.04 83.11,68.13 84.09,64.41 81.11,61.98 84.95,61.77\" fill=\"#E8BC3B\"/><polygon points=\"69.66,58.18 71.05,61.77 74.89,61.98 71.91,64.41 72.89,68.13 69.66,66.04 66.42,68.13 67.41,64.41 64.43,61.98 68.27,61.77\" fill=\"#E8BC3B\"/><polygon points=\"56.16,48.37 57.55,51.96 61.39,52.17 58.41,54.6 59.39,58.32 56.16,56.24 52.92,58.32 53.91,54.6 50.93,52.17 54.77,51.96\" fill=\"#E8BC3B\"/><polygon points=\"51,32.5 52.39,36.09 56.23,36.3 53.25,38.73 54.23,42.45 51,40.37 47.77,42.45 48.75,38.73 45.77,36.3 49.61,36.09\" fill=\"#E8BC3B\"/><polygon points=\"56.16,16.63 57.55,20.22 61.39,20.43 58.41,22.86 59.39,26.58 56.16,24.49 52.92,26.58 53.91,22.86 50.93,20.43 54.77,20.22\" fill=\"#E8BC3B\"/><polygon points=\"69.66,6.82 71.05,10.41 74.89,10.62 71.91,13.05 72.89,16.77 69.66,14.69 66.42,16.77 67.41,13.05 64.43,10.62 68.27,10.41\" fill=\"#E8BC3B\"/><polygon points=\"86.34,6.82 87.73,10.41 91.57,10.62 88.59,13.05 89.58,16.77 86.34,14.69 83.11,16.77 84.09,13.05 81.11,10.62 84.95,10.41\" fill=\"#E8BC3B\"/><polygon points=\"99.84,16.63 101.23,20.22 105.07,20.43 102.09,22.86 103.08,26.58 99.84,24.49 96.61,26.58 97.59,22.86 94.61,20.43 98.45,20.22\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "DJ": {
+    "motif": "Blue–green with white triangle and red star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"38.05\" fill=\"#5C9EC3\"/><rect x=\"0\" y=\"38\" width=\"240\" height=\"38.05\" fill=\"#287D56\"/><polygon points=\"0,0 105,38 0,76\" fill=\"#F3F0E8\"/><polygon points=\"32,22 36.04,32.43 47.22,33.06 38.54,40.13 41.4,50.94 32,44.88 22.6,50.94 25.46,40.13 16.78,33.06 27.96,32.43\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "DZ": {
+    "motif": "Green and warm white, red crescent and star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#F3F0E8\"/><polygon points=\"0,0 120,0 120,76 0,76\" fill=\"#287D56\"/><circle cx=\"120\" cy=\"38\" r=\"29\" fill=\"#CE3449\"/><circle cx=\"130\" cy=\"34\" r=\"23\" fill=\"#F3F0E8\"/><polygon points=\"143,23 146.79,32.78 157.27,33.36 149.13,39.99 151.82,50.14 143,44.45 134.18,50.14 136.87,39.99 128.73,33.36 139.21,32.78\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "EH": {
+    "motif": "Black–white–green, red triangle, crescent and star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#20252A\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#287D56\"/><polygon points=\"0,0 81,38 0,76\" fill=\"#CE3449\"/><rect x=\"89\" y=\"20\" width=\"87\" height=\"36\" fill=\"#F3F0E8\"/><circle cx=\"124\" cy=\"38\" r=\"19\" fill=\"#CE3449\"/><circle cx=\"131.98\" cy=\"35.72\" r=\"15.58\" fill=\"#F3F0E8\"/><polygon points=\"151,28 153.53,34.52 160.51,34.91 155.09,39.33 156.88,46.09 151,42.3 145.12,46.09 146.91,39.33 141.49,34.91 148.47,34.52\" fill=\"#CE3449\"/>",
+    "reference_type": "regional flag reference; territorial status disputed"
+  },
+  "ER": {
+    "motif": "Green and blue with red wedge and gold branch",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"38.05\" fill=\"#287D56\"/><rect x=\"0\" y=\"38\" width=\"240\" height=\"38.05\" fill=\"#376AA0\"/><polygon points=\"0,0 186,38 0,76\" fill=\"#CE3449\"/><path d=\"M53 59L53 17\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"4\"/><path d=\"M53 18L69 10\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"5\"/><path d=\"M53 28L37 20\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"5\"/><path d=\"M53 38L69 30\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"5\"/><path d=\"M53 48L37 40\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"5\"/><path d=\"M53 58L69 50\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"5\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "ET": {
+    "motif": "Green–yellow–red with blue medallion and golden star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#287D56\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#CE3449\"/><circle cx=\"120\" cy=\"38\" r=\"30\" fill=\"#376AA0\"/><polygon points=\"120,15 126.08,29.63 141.87,30.89 129.84,41.2 133.52,56.61 120,48.35 106.48,56.61 110.16,41.2 98.13,30.89 113.92,29.63\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "GA": {
+    "motif": "Green, gold and blue bands",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#287D56\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#376AA0\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "GH": {
+    "motif": "Red–gold–green with black star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#CE3449\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#287D56\"/><polygon points=\"120,16 125.56,30.35 140.92,31.2 129,40.92 132.93,55.8 120,47.46 107.07,55.8 111,40.92 99.08,31.2 114.44,30.35\" fill=\"#20252A\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "GM": {
+    "motif": "Red–blue–green with white separators",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"23\" width=\"240\" height=\"30\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"29\" width=\"240\" height=\"18\" fill=\"#29466E\"/><rect x=\"0\" y=\"53\" width=\"240\" height=\"23\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "GN": {
+    "motif": "Red–gold–green vertical fields",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#CE3449\"/><rect x=\"80\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#E8BC3B\"/><rect x=\"160\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "GQ": {
+    "motif": "Green–white–red, blue triangle and tree shield",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#287D56\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#CE3449\"/><polygon points=\"0,0 67,38 0,76\" fill=\"#376AA0\"/><path d=\"M122 14H160V36Q158 54 141 63Q124 54 122 36Z\" fill=\"#F3F0E8\"/><rect x=\"138\" y=\"40\" width=\"6\" height=\"16\" fill=\"#8D6A43\"/><circle cx=\"141\" cy=\"29\" r=\"13\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "GW": {
+    "motif": "Red leading field with black star, gold and green",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"38.05\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"38\" width=\"240\" height=\"38.05\" fill=\"#287D56\"/><rect x=\"0\" y=\"0\" width=\"89\" height=\"76\" fill=\"#CE3449\"/><polygon points=\"43,16 48.56,30.35 63.92,31.2 52,40.92 55.93,55.8 43,47.46 30.07,55.8 34,40.92 22.08,31.2 37.44,30.35\" fill=\"#20252A\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "KM": {
+    "motif": "Gold–white–red–blue, green triangle with crescent and stars",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"19.05\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"19\" width=\"240\" height=\"19.05\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"38\" width=\"240\" height=\"19.05\" fill=\"#CE3449\"/><rect x=\"0\" y=\"57\" width=\"240\" height=\"19.05\" fill=\"#376AA0\"/><polygon points=\"0,0 136,38 0,76\" fill=\"#287D56\"/><circle cx=\"40\" cy=\"38\" r=\"23\" fill=\"#F3F0E8\"/><circle cx=\"49.66\" cy=\"35.24\" r=\"18.86\" fill=\"#287D56\"/><polygon points=\"68,7 69.26,10.26 72.76,10.45 70.04,12.66 70.94,16.05 68,14.15 65.06,16.05 65.96,12.66 63.24,10.45 66.74,10.26\" fill=\"#F3F0E8\"/><polygon points=\"68,24 69.26,27.26 72.76,27.45 70.04,29.66 70.94,33.05 68,31.15 65.06,33.05 65.96,29.66 63.24,27.45 66.74,27.26\" fill=\"#F3F0E8\"/><polygon points=\"68,41 69.26,44.26 72.76,44.45 70.04,46.66 70.94,50.05 68,48.15 65.06,50.05 65.96,46.66 63.24,44.45 66.74,44.26\" fill=\"#F3F0E8\"/><polygon points=\"68,58 69.26,61.26 72.76,61.45 70.04,63.66 70.94,67.05 68,65.15 65.06,67.05 65.96,63.66 63.24,61.45 66.74,61.26\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "LR": {
+    "motif": "Red/white bands with blue canton and white star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"15.25\" fill=\"#CE3449\"/><rect x=\"0\" y=\"15.2\" width=\"240\" height=\"15.25\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"30.4\" width=\"240\" height=\"15.25\" fill=\"#CE3449\"/><rect x=\"0\" y=\"45.6\" width=\"240\" height=\"15.25\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"60.8\" width=\"240\" height=\"15.25\" fill=\"#CE3449\"/><rect x=\"0\" y=\"0\" width=\"82\" height=\"76\" fill=\"#29466E\"/><polygon points=\"41,11 47.82,28.61 66.68,29.66 52.04,41.59 56.87,59.84 41,49.61 25.13,59.84 29.96,41.59 15.32,29.66 34.18,28.61\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "LS": {
+    "motif": "Blue–white–green and black Basotho hat",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#376AA0\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#287D56\"/><rect x=\"79\" y=\"15\" width=\"82\" height=\"46\" fill=\"#F3F0E8\"/><path d=\"M120 12L142 48H153V58H87V48H98Z\" fill=\"#20252A\"/><circle cx=\"120\" cy=\"13\" r=\"5\" fill=\"#20252A\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "LY": {
+    "motif": "Red–black–green, white crescent and star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#20252A\"/><rect x=\"0\" y=\"0\" width=\"240\" height=\"19\" fill=\"#CE3449\"/><rect x=\"0\" y=\"57\" width=\"240\" height=\"19\" fill=\"#287D56\"/><circle cx=\"109\" cy=\"38\" r=\"19\" fill=\"#F3F0E8\"/><circle cx=\"116.98\" cy=\"35.72\" r=\"15.58\" fill=\"#20252A\"/><polygon points=\"140,27 142.78,34.17 150.46,34.6 144.5,39.46 146.47,46.9 140,42.73 133.53,46.9 135.5,39.46 129.54,34.6 137.22,34.17\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "MG": {
+    "motif": "White vertical block, red over green",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"38.05\" fill=\"#CE3449\"/><rect x=\"0\" y=\"38\" width=\"240\" height=\"38.05\" fill=\"#287D56\"/><rect x=\"0\" y=\"0\" width=\"81\" height=\"76\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "ML": {
+    "motif": "Green–gold–red vertical fields",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#287D56\"/><rect x=\"80\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#E8BC3B\"/><rect x=\"160\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "MR": {
+    "motif": "Red edge bars, green field, gold crescent and star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#287D56\"/><rect x=\"0\" y=\"0\" width=\"240\" height=\"12\" fill=\"#CE3449\"/><rect x=\"0\" y=\"64\" width=\"240\" height=\"12\" fill=\"#CE3449\"/><circle cx=\"120\" cy=\"39\" r=\"25\" fill=\"#E8BC3B\"/><circle cx=\"120\" cy=\"30\" r=\"22\" fill=\"#287D56\"/><polygon points=\"120,12 122.78,19.17 130.46,19.6 124.5,24.46 126.47,31.9 120,27.73 113.53,31.9 115.5,24.46 109.54,19.6 117.22,19.17\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "MU": {
+    "motif": "Red, blue, gold and green fields",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"19.05\" fill=\"#CE3449\"/><rect x=\"0\" y=\"19\" width=\"240\" height=\"19.05\" fill=\"#29466E\"/><rect x=\"0\" y=\"38\" width=\"240\" height=\"19.05\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"57\" width=\"240\" height=\"19.05\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "MW": {
+    "motif": "Black–red–green, red rising sun",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#20252A\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#CE3449\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#287D56\"/><polygon points=\"120,5 122.99,10.96 128.04,6.6 128.52,13.25 134.85,11.15 132.75,17.48 139.4,17.96 135.04,23.01 141,26 135.04,28.99 139.4,34.04 132.75,34.52 134.85,40.85 128.52,38.75 128.04,45.4 122.99,41.04 120,47 117.01,41.04 111.96,45.4 111.48,38.75 105.15,40.85 107.25,34.52 100.6,34.04 104.96,28.99 99,26 104.96,23.01 100.6,17.96 107.25,17.48 105.15,11.15 111.48,13.25 111.96,6.6 117.01,10.96\" fill=\"#CE3449\"/><circle cx=\"120\" cy=\"26\" r=\"11.76\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "MZ": {
+    "motif": "Green–black–gold with white separators and red wedge",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#287D56\"/><rect x=\"0\" y=\"25\" width=\"240\" height=\"28\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"30\" width=\"240\" height=\"18\" fill=\"#20252A\"/><rect x=\"0\" y=\"53\" width=\"240\" height=\"23\" fill=\"#E8BC3B\"/><polygon points=\"0,0 110,38 0,76\" fill=\"#CE3449\"/><polygon points=\"36,16 41.56,30.35 56.92,31.2 45,40.92 48.93,55.8 36,47.46 23.07,55.8 27,40.92 15.08,31.2 30.44,30.35\" fill=\"#E8BC3B\"/><rect x=\"23\" y=\"32\" width=\"26\" height=\"10\" fill=\"#20252A\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "NA": {
+    "motif": "Blue and green, diagonal red stripe edged white, sun",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#287D56\"/><polygon points=\"0,0 240,0 0,76\" fill=\"#29466E\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"40\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"30\"/><polygon points=\"40,3 42.83,7.42 47.5,5.01 47.74,10.26 52.99,10.5 50.58,15.17 55,18 50.58,20.83 52.99,25.5 47.74,25.74 47.5,30.99 42.83,28.58 40,33 37.17,28.58 32.5,30.99 32.26,25.74 27.01,25.5 29.42,20.83 25,18 29.42,15.17 27.01,10.5 32.26,10.26 32.5,5.01 37.17,7.42\" fill=\"#E8BC3B\"/><circle cx=\"40\" cy=\"18\" r=\"8.4\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "NE": {
+    "motif": "Orange–white–green with orange disc",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#DC873D\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#287D56\"/><rect x=\"97\" y=\"14\" width=\"46\" height=\"48\" fill=\"#F3F0E8\"/><circle cx=\"120\" cy=\"38\" r=\"21\" fill=\"#DC873D\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "NG": {
+    "motif": "Green–white–green vertical fields",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#287D56\"/><rect x=\"80\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"160\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "RW": {
+    "motif": "Blue field, yellow/green base, gold sun",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#5C9EC3\"/><rect x=\"0\" y=\"42\" width=\"240\" height=\"17\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"59\" width=\"240\" height=\"17\" fill=\"#287D56\"/><polygon points=\"199,3 201.56,8.11 205.89,4.37 206.3,10.07 211.73,8.27 209.93,13.7 215.63,14.11 211.89,18.44 217,21 211.89,23.56 215.63,27.89 209.93,28.3 211.73,33.73 206.3,31.93 205.89,37.63 201.56,33.89 199,39 196.44,33.89 192.11,37.63 191.7,31.93 186.27,33.73 188.07,28.3 182.37,27.89 186.11,23.56 181,21 186.11,18.44 182.37,14.11 188.07,13.7 186.27,8.27 191.7,10.07 192.11,4.37 196.44,8.11\" fill=\"#E8BC3B\"/><circle cx=\"199\" cy=\"21\" r=\"10.08\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "SC": {
+    "motif": "Five radiating colors from lower left",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><polygon points=\"0,76 0,0 74,0\" fill=\"#376AA0\"/><polygon points=\"0,76 74,0 158,0\" fill=\"#E8BC3B\"/><polygon points=\"0,76 240,22 240,45\" fill=\"#F3F0E8\"/><polygon points=\"0,76 240,45 240,76\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "SD": {
+    "motif": "Red–white–black and green triangle",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#CE3449\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#20252A\"/><polygon points=\"0,0 97,38 0,76\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "SL": {
+    "motif": "Green–white–blue fields",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#287D56\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#5C9EC3\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "SN": {
+    "motif": "Green–gold–red and green star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#287D56\"/><rect x=\"80\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#E8BC3B\"/><rect x=\"160\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#CE3449\"/><polygon points=\"120,14 126.07,29.65 142.83,30.58 129.81,41.19 134.11,57.42 120,48.32 105.89,57.42 110.19,41.19 97.17,30.58 113.93,29.65\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "SO": {
+    "motif": "Light blue with white star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#5C9EC3\"/><polygon points=\"120,7 127.84,27.22 149.48,28.42 132.68,42.12 138.22,63.08 120,51.33 101.78,63.08 107.32,42.12 90.52,28.42 112.16,27.22\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "SS": {
+    "motif": "Black–red–green, white rules, blue triangle and star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#20252A\"/><rect x=\"0\" y=\"22\" width=\"240\" height=\"32\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"27\" width=\"240\" height=\"22\" fill=\"#CE3449\"/><rect x=\"0\" y=\"54\" width=\"240\" height=\"22\" fill=\"#287D56\"/><polygon points=\"0,0 100,38 0,76\" fill=\"#29466E\"/><polygon points=\"33,21 37.3,32.09 49.17,32.75 39.95,40.26 42.99,51.75 33,45.31 23.01,51.75 26.05,40.26 16.83,32.75 28.7,32.09\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "ST": {
+    "motif": "Green–gold–green, red triangle, two black stars",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#287D56\"/><rect x=\"0\" y=\"17\" width=\"240\" height=\"42\" fill=\"#E8BC3B\"/><polygon points=\"0,0 75,38 0,76\" fill=\"#CE3449\"/><polygon points=\"119,19 123.8,31.39 137.07,32.13 126.77,40.52 130.17,53.37 119,46.17 107.83,53.37 111.23,40.52 100.93,32.13 114.2,31.39\" fill=\"#20252A\"/><polygon points=\"186,19 190.8,31.39 204.07,32.13 193.77,40.52 197.17,53.37 186,46.17 174.83,53.37 178.23,40.52 167.93,32.13 181.2,31.39\" fill=\"#20252A\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "SZ": {
+    "motif": "Blue–red–blue, gold trim, shield",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><rect x=\"0\" y=\"14\" width=\"240\" height=\"48\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"19\" width=\"240\" height=\"38\" fill=\"#CE3449\"/><polygon points=\"70,38 120,13 170,38 120,63\" fill=\"#F3F0E8\"/><polygon points=\"97,38 120,13 143,38 120,63\" fill=\"#20252A\"/><path d=\"M50 38L190 38\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"4\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "TD": {
+    "motif": "Blue–gold–red vertical fields",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#29466E\"/><rect x=\"80\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#E8BC3B\"/><rect x=\"160\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "TG": {
+    "motif": "Green/gold stripes with red canton and white star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"15.25\" fill=\"#287D56\"/><rect x=\"0\" y=\"15.2\" width=\"240\" height=\"15.25\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"30.4\" width=\"240\" height=\"15.25\" fill=\"#287D56\"/><rect x=\"0\" y=\"45.6\" width=\"240\" height=\"15.25\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"60.8\" width=\"240\" height=\"15.25\" fill=\"#287D56\"/><rect x=\"0\" y=\"0\" width=\"77\" height=\"76\" fill=\"#CE3449\"/><polygon points=\"38,13 44.32,29.3 61.78,30.27 48.22,41.32 52.69,58.23 38,48.75 23.31,58.23 27.78,41.32 14.22,30.27 31.68,29.3\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "TN": {
+    "motif": "Red field, white disc, red crescent and star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><circle cx=\"120\" cy=\"38\" r=\"32\" fill=\"#F3F0E8\"/><circle cx=\"115\" cy=\"38\" r=\"22\" fill=\"#CE3449\"/><circle cx=\"124.24\" cy=\"35.36\" r=\"18.04\" fill=\"#F3F0E8\"/><polygon points=\"137,26 140.03,33.83 148.41,34.29 141.91,39.59 144.05,47.71 137,43.16 129.95,47.71 132.09,39.59 125.59,34.29 133.97,33.83\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "TZ": {
+    "motif": "Green and blue, black diagonal with gold trim",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#376AA0\"/><polygon points=\"0,0 240,0 0,76\" fill=\"#287D56\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"35\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#20252A\" stroke-width=\"25\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "UG": {
+    "motif": "Black–gold–red stripes and crane silhouette",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"12.7167\" fill=\"#20252A\"/><rect x=\"0\" y=\"12.6667\" width=\"240\" height=\"12.7167\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"12.7167\" fill=\"#CE3449\"/><rect x=\"0\" y=\"38\" width=\"240\" height=\"12.7167\" fill=\"#20252A\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"12.7167\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"63.3333\" width=\"240\" height=\"12.7167\" fill=\"#CE3449\"/><circle cx=\"120\" cy=\"38\" r=\"28\" fill=\"#F3F0E8\"/><path d=\"M84 22Q105 16 120 36Q135 16 156 22L132 45L120 56L108 45Z\" fill=\"#20252A\"/><path d=\"M121 38L121 58\" fill=\"none\" stroke=\"#20252A\" stroke-width=\"5\"/><circle cx=\"131\" cy=\"22\" r=\"6\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "ZM": {
+    "motif": "Green field, red/black/orange bars and orange eagle",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#287D56\"/><rect x=\"155\" y=\"35\" width=\"28\" height=\"41\" fill=\"#CE3449\"/><rect x=\"183\" y=\"35\" width=\"28\" height=\"41\" fill=\"#20252A\"/><rect x=\"211\" y=\"35\" width=\"29\" height=\"41\" fill=\"#DC873D\"/><path d=\"M161 3Q182 -3 197 17Q212 -3 233 3L209 26L197 37L185 26Z\" fill=\"#DC873D\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "ZW": {
+    "motif": "Green/gold/red/black stripes and white triangle",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"10.9071\" fill=\"#287D56\"/><rect x=\"0\" y=\"10.8571\" width=\"240\" height=\"10.9071\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"21.7143\" width=\"240\" height=\"10.9071\" fill=\"#CE3449\"/><rect x=\"0\" y=\"32.5714\" width=\"240\" height=\"10.9071\" fill=\"#20252A\"/><rect x=\"0\" y=\"43.4286\" width=\"240\" height=\"10.9071\" fill=\"#CE3449\"/><rect x=\"0\" y=\"54.2857\" width=\"240\" height=\"10.9071\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"65.1429\" width=\"240\" height=\"10.9071\" fill=\"#287D56\"/><polygon points=\"0,0 103,38 0,76\" fill=\"#20252A\"/><polygon points=\"0,0 88,38 0,76\" fill=\"#F3F0E8\"/><polygon points=\"32,19 36.8,31.39 50.07,32.13 39.77,40.52 43.17,53.37 32,46.17 20.83,53.37 24.23,40.52 13.93,32.13 27.2,31.39\" fill=\"#CE3449\"/><path d=\"M-4 22Q17 16 32 36Q47 16 68 22L44 45L32 56L20 45Z\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "AG": {
+    "motif": "Black, rising sun, blue and white, red sides",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><polygon points=\"38,0 202,0 120,76\" fill=\"#20252A\"/><polygon points=\"120,0 125.48,8.55 134.5,3.89 134.97,14.03 145.11,14.5 140.45,23.52 149,29 140.45,34.48 145.11,43.5 134.97,43.97 134.5,54.11 125.48,49.45 120,58 114.52,49.45 105.5,54.11 105.03,43.97 94.89,43.5 99.55,34.48 91,29 99.55,23.52 94.89,14.5 105.03,14.03 105.5,3.89 114.52,8.55\" fill=\"#E8BC3B\"/><circle cx=\"120\" cy=\"29\" r=\"16.24\" fill=\"#E8BC3B\"/><polygon points=\"68,35 172,35 120,76\" fill=\"#376AA0\"/><polygon points=\"88,55 152,55 120,76\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "AW": {
+    "motif": "Light blue, gold double stripe and red four-point star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#5C9EC3\"/><rect x=\"0\" y=\"48\" width=\"240\" height=\"7\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"63\" width=\"240\" height=\"7\" fill=\"#E8BC3B\"/><polygon points=\"44,1 48.95,21.05 69,26 48.95,30.95 44,51 39.05,30.95 19,26 39.05,21.05\" fill=\"#F3F0E8\"/><polygon points=\"44,6 47.82,22.18 64,26 47.82,29.82 44,46 40.18,29.82 24,26 40.18,22.18\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "BB": {
+    "motif": "Blue–gold–blue with broken trident",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#376AA0\"/><rect x=\"80\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#E8BC3B\"/><rect x=\"160\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#376AA0\"/><rect x=\"116\" y=\"24\" width=\"8\" height=\"40\" fill=\"#20252A\"/><path d=\"M92 12L101 18L106 42L116 38V15L120 7L124 15V38L134 42L139 18L148 12L143 47L120 53L97 47Z\" fill=\"#20252A\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "BO": {
+    "motif": "Red, gold and green fields",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#CE3449\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "BS": {
+    "motif": "Aquamarine–gold–aquamarine with black triangle",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#48A6A8\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#48A6A8\"/><polygon points=\"0,0 110,38 0,76\" fill=\"#20252A\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "BZ": {
+    "motif": "Blue, red edges, white disc and abstract shield",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><rect x=\"0\" y=\"0\" width=\"240\" height=\"9\" fill=\"#CE3449\"/><rect x=\"0\" y=\"67\" width=\"240\" height=\"9\" fill=\"#CE3449\"/><circle cx=\"120\" cy=\"38\" r=\"32\" fill=\"#F3F0E8\"/><path d=\"M101 14H139V36Q137 54 120 63Q103 54 101 36Z\" fill=\"#8D6A43\"/><rect x=\"108\" y=\"23\" width=\"24\" height=\"9\" fill=\"#287D56\"/><circle cx=\"120\" cy=\"44\" r=\"8\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "CU": {
+    "motif": "Blue/white stripes and red triangle with white star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"15.25\" fill=\"#376AA0\"/><rect x=\"0\" y=\"15.2\" width=\"240\" height=\"15.25\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"30.4\" width=\"240\" height=\"15.25\" fill=\"#376AA0\"/><rect x=\"0\" y=\"45.6\" width=\"240\" height=\"15.25\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"60.8\" width=\"240\" height=\"15.25\" fill=\"#376AA0\"/><polygon points=\"0,0 116,38 0,76\" fill=\"#CE3449\"/><polygon points=\"37,18 42.05,31.04 56.02,31.82 45.18,40.66 48.76,54.18 37,46.6 25.24,54.18 28.82,40.66 17.98,31.82 31.95,31.04\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "CW": {
+    "motif": "Deep blue, yellow stripe and two white stars",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><rect x=\"0\" y=\"50\" width=\"240\" height=\"11\" fill=\"#E8BC3B\"/><polygon points=\"32,7 35.29,15.48 44.36,15.98 37.32,21.73 39.64,30.52 32,25.59 24.36,30.52 26.68,21.73 19.64,15.98 28.71,15.48\" fill=\"#F3F0E8\"/><polygon points=\"58,25 60.27,30.87 66.56,31.22 61.68,35.2 63.29,41.28 58,37.87 52.71,41.28 54.32,35.2 49.44,31.22 55.73,30.87\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "DM": {
+    "motif": "Green, yellow/black/white cross and red disc with parrot",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#287D56\"/><rect x=\"0\" y=\"26\" width=\"240\" height=\"24\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"34\" width=\"240\" height=\"8\" fill=\"#20252A\"/><rect x=\"0\" y=\"42\" width=\"240\" height=\"8\" fill=\"#F3F0E8\"/><rect x=\"61\" y=\"0\" width=\"24\" height=\"76\" fill=\"#E8BC3B\"/><rect x=\"69\" y=\"0\" width=\"8\" height=\"76\" fill=\"#20252A\"/><rect x=\"77\" y=\"0\" width=\"8\" height=\"76\" fill=\"#F3F0E8\"/><circle cx=\"132\" cy=\"38\" r=\"29\" fill=\"#CE3449\"/><path d=\"M96 25Q117 19 132 39Q147 19 168 25L144 48L132 59L120 48Z\" fill=\"#744E86\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "DO": {
+    "motif": "Red and blue quartered by white cross and central shield",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><rect x=\"120\" y=\"0\" width=\"120\" height=\"38\" fill=\"#CE3449\"/><rect x=\"0\" y=\"38\" width=\"120\" height=\"38\" fill=\"#CE3449\"/><rect x=\"0\" y=\"30\" width=\"240\" height=\"16\" fill=\"#F3F0E8\"/><rect x=\"110\" y=\"0\" width=\"20\" height=\"76\" fill=\"#F3F0E8\"/><path d=\"M101 14H139V36Q137 54 120 63Q103 54 101 36Z\" fill=\"#29466E\"/><rect x=\"108\" y=\"23\" width=\"24\" height=\"9\" fill=\"#CE3449\"/><circle cx=\"120\" cy=\"44\" r=\"8\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "EC": {
+    "motif": "Gold, blue and red with simplified shield",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"38\" width=\"240\" height=\"19\" fill=\"#376AA0\"/><rect x=\"0\" y=\"57\" width=\"240\" height=\"19\" fill=\"#CE3449\"/><path d=\"M101 14H139V36Q137 54 120 63Q103 54 101 36Z\" fill=\"#29466E\"/><rect x=\"108\" y=\"23\" width=\"24\" height=\"9\" fill=\"#E8BC3B\"/><circle cx=\"120\" cy=\"44\" r=\"8\" fill=\"#E8BC3B\"/><polygon points=\"120,16 121.89,18.95 125,17.34 125.16,20.84 128.66,21 127.05,24.11 130,26 127.05,27.89 128.66,31 125.16,31.16 125,34.66 121.89,33.05 120,36 118.11,33.05 115,34.66 114.84,31.16 111.34,31 112.95,27.89 110,26 112.95,24.11 111.34,21 114.84,20.84 115,17.34 118.11,18.95\" fill=\"#E8BC3B\"/><circle cx=\"120\" cy=\"26\" r=\"5.6\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "GD": {
+    "motif": "Red frame, yellow/green diagonals and stars",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><rect x=\"8\" y=\"10\" width=\"224\" height=\"56\" fill=\"#E8BC3B\"/><polygon points=\"8,10 120,38 8,66\" fill=\"#287D56\"/><polygon points=\"232,10 120,38 232,66\" fill=\"#287D56\"/><circle cx=\"120\" cy=\"38\" r=\"19\" fill=\"#CE3449\"/><polygon points=\"120,24 123.54,33.13 133.31,33.67 125.73,39.86 128.23,49.33 120,44.02 111.77,49.33 114.27,39.86 106.69,33.67 116.46,33.13\" fill=\"#E8BC3B\"/><polygon points=\"54,-1 55.52,2.91 59.71,3.15 56.45,5.8 57.53,9.85 54,7.58 50.47,9.85 51.55,5.8 48.29,3.15 52.48,2.91\" fill=\"#E8BC3B\"/><polygon points=\"120,-1 121.52,2.91 125.71,3.15 122.45,5.8 123.53,9.85 120,7.58 116.47,9.85 117.55,5.8 114.29,3.15 118.48,2.91\" fill=\"#E8BC3B\"/><polygon points=\"186,-1 187.52,2.91 191.71,3.15 188.45,5.8 189.53,9.85 186,7.58 182.47,9.85 183.55,5.8 180.29,3.15 184.48,2.91\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "GT": {
+    "motif": "Blue–white–blue with wreath and scroll abstraction",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#5C9EC3\"/><rect x=\"80\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"160\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#5C9EC3\"/><circle cx=\"120\" cy=\"38\" r=\"23\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"6\"/><rect x=\"108\" y=\"21\" width=\"24\" height=\"34\" fill=\"#8D6A43\"/><path d=\"M84 12Q105 6 120 26Q135 6 156 12L132 35L120 46L108 35Z\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "GY": {
+    "motif": "Green with gold and red arrowheads",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#287D56\"/><polygon points=\"0,0 229,38 0,76\" fill=\"#F3F0E8\"/><polygon points=\"0,0 209,38 0,76\" fill=\"#E8BC3B\"/><polygon points=\"0,0 112,38 0,76\" fill=\"#20252A\"/><polygon points=\"0,0 97,38 0,76\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "HN": {
+    "motif": "Turquoise–white–turquoise with five stars",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#5C9EC3\"/><rect x=\"0\" y=\"18\" width=\"240\" height=\"40\" fill=\"#F3F0E8\"/><polygon points=\"81,19 83.02,24.22 88.61,24.53 84.27,28.06 85.7,33.47 81,30.44 76.3,33.47 77.73,28.06 73.39,24.53 78.98,24.22\" fill=\"#5C9EC3\"/><polygon points=\"159,19 161.02,24.22 166.61,24.53 162.27,28.06 163.7,33.47 159,30.44 154.3,33.47 155.73,28.06 151.39,24.53 156.98,24.22\" fill=\"#5C9EC3\"/><polygon points=\"120,30 122.02,35.22 127.61,35.53 123.27,39.06 124.7,44.47 120,41.44 115.3,44.47 116.73,39.06 112.39,35.53 117.98,35.22\" fill=\"#5C9EC3\"/><polygon points=\"81,41 83.02,46.22 88.61,46.53 84.27,50.06 85.7,55.47 81,52.44 76.3,55.47 77.73,50.06 73.39,46.53 78.98,46.22\" fill=\"#5C9EC3\"/><polygon points=\"159,41 161.02,46.22 166.61,46.53 162.27,50.06 163.7,55.47 159,52.44 154.3,55.47 155.73,50.06 151.39,46.53 156.98,46.22\" fill=\"#5C9EC3\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "HT": {
+    "motif": "Blue and red with white panel and palm",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"38.05\" fill=\"#29466E\"/><rect x=\"0\" y=\"38\" width=\"240\" height=\"38.05\" fill=\"#CE3449\"/><rect x=\"91\" y=\"11\" width=\"58\" height=\"54\" fill=\"#F3F0E8\"/><path d=\"M120 61L122 31\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><path d=\"M122 31L95 32\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><path d=\"M122 31L103 18\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><path d=\"M122 31L120 13\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><path d=\"M122 31L140 19\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><path d=\"M122 31L147 33\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "JM": {
+    "motif": "Gold saltire separates green and black",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#20252A\"/><polygon points=\"0,0 240,0 120,38\" fill=\"#287D56\"/><polygon points=\"0,76 240,76 120,38\" fill=\"#287D56\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"18\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"18\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "KN": {
+    "motif": "Green/red and black diagonal with gold trim, two stars",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><polygon points=\"0,0 240,0 0,76\" fill=\"#287D56\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"44\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#20252A\" stroke-width=\"34\"/><polygon points=\"74,40 77.29,48.48 86.36,48.98 79.32,54.73 81.64,63.52 74,58.59 66.36,63.52 68.68,54.73 61.64,48.98 70.71,48.48\" fill=\"#F3F0E8\"/><polygon points=\"166,10 169.29,18.48 178.36,18.98 171.32,24.73 173.64,33.52 166,28.59 158.36,33.52 160.68,24.73 153.64,18.98 162.71,18.48\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "LC": {
+    "motif": "Blue with black/white and gold peaks",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#5C9EC3\"/><polygon points=\"120,5 158,68 82,68\" fill=\"#F3F0E8\"/><polygon points=\"120,12 151,68 89,68\" fill=\"#20252A\"/><polygon points=\"120,33 156,68 84,68\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "NI": {
+    "motif": "Blue–white–blue with triangle and rainbow abstraction",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#376AA0\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#376AA0\"/><polygon points=\"120,13 149,58 91,58\" fill=\"#E8BC3B\"/><polygon points=\"120,21 141,52 99,52\" fill=\"#5C9EC3\"/><polygon points=\"100,52 120,40 24100,52\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "PA": {
+    "motif": "Quartered red, blue and white with two stars",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"120\" y=\"0\" width=\"120\" height=\"38\" fill=\"#CE3449\"/><rect x=\"0\" y=\"38\" width=\"120\" height=\"38\" fill=\"#376AA0\"/><polygon points=\"60,4 63.79,13.78 74.27,14.36 66.13,20.99 68.82,31.14 60,25.45 51.18,31.14 53.87,20.99 45.73,14.36 56.21,13.78\" fill=\"#376AA0\"/><polygon points=\"180,42 183.79,51.78 194.27,52.36 186.13,58.99 188.82,69.14 180,63.45 171.18,69.14 173.87,58.99 165.73,52.36 176.21,51.78\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "PR": {
+    "motif": "Red/white stripes, blue triangle, single white star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"15.25\" fill=\"#CE3449\"/><rect x=\"0\" y=\"15.2\" width=\"240\" height=\"15.25\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"30.4\" width=\"240\" height=\"15.25\" fill=\"#CE3449\"/><rect x=\"0\" y=\"45.6\" width=\"240\" height=\"15.25\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"60.8\" width=\"240\" height=\"15.25\" fill=\"#CE3449\"/><polygon points=\"0,0 118,38 0,76\" fill=\"#5C9EC3\"/><polygon points=\"39,15 44.81,30 60.87,30.89 48.41,41.06 52.52,56.61 39,47.89 25.48,56.61 29.59,41.06 17.13,30.89 33.19,30\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "PY": {
+    "motif": "Red–white–blue with simplified central roundel",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#CE3449\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#29466E\"/><circle cx=\"120\" cy=\"38\" r=\"24\" fill=\"#F3F0E8\"/><circle cx=\"120\" cy=\"38\" r=\"18\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"5\"/><polygon points=\"120,25 123.29,33.48 132.36,33.98 125.32,39.73 127.64,48.52 120,43.59 112.36,48.52 114.68,39.73 107.64,33.98 116.71,33.48\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "SR": {
+    "motif": "Green, white, red and gold star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#287D56\"/><rect x=\"0\" y=\"15\" width=\"240\" height=\"46\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"21\" width=\"240\" height=\"34\" fill=\"#CE3449\"/><polygon points=\"120,13 126.32,29.3 143.78,30.27 130.22,41.32 134.69,58.23 120,48.75 105.31,58.23 109.78,41.32 96.22,30.27 113.68,29.3\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "SV": {
+    "motif": "Blue–white–blue with gold triangle and green base",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#376AA0\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#376AA0\"/><polygon points=\"120,12 149,57 91,57\" fill=\"#E8BC3B\"/><polygon points=\"120,22 139,50 101,50\" fill=\"#5C9EC3\"/><polygon points=\"101,50 120,38 139,50\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "TT": {
+    "motif": "Red with black descending diagonal edged white",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"41\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#20252A\" stroke-width=\"31\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "UY": {
+    "motif": "Blue stripes and golden Sun of May",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"10.9071\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"10.8571\" width=\"240\" height=\"10.9071\" fill=\"#376AA0\"/><rect x=\"0\" y=\"21.7143\" width=\"240\" height=\"10.9071\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"32.5714\" width=\"240\" height=\"10.9071\" fill=\"#376AA0\"/><rect x=\"0\" y=\"43.4286\" width=\"240\" height=\"10.9071\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"54.2857\" width=\"240\" height=\"10.9071\" fill=\"#376AA0\"/><rect x=\"0\" y=\"65.1429\" width=\"240\" height=\"10.9071\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"0\" width=\"83\" height=\"76\" fill=\"#F3F0E8\"/><polygon points=\"41,10 44.99,17.95 51.72,12.13 52.36,21 60.8,18.2 58,26.64 66.87,27.28 61.05,34.01 69,38 61.05,41.99 66.87,48.72 58,49.36 60.8,57.8 52.36,55 51.72,63.87 44.99,58.05 41,66 37.01,58.05 30.28,63.87 29.64,55 21.2,57.8 24,49.36 15.13,48.72 20.95,41.99 13,38 20.95,34.01 15.13,27.28 24,26.64 21.2,18.2 29.64,21 30.28,12.13 37.01,17.95\" fill=\"#E8BC3B\"/><circle cx=\"41\" cy=\"38\" r=\"15.68\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "VC": {
+    "motif": "Blue, gold and green with three green diamonds",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#376AA0\"/><rect x=\"80\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#E8BC3B\"/><rect x=\"160\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#287D56\"/><polygon points=\"110,20 120,7 130,20 120,33\" fill=\"#287D56\"/><polygon points=\"96,46 106,33 116,46 106,59\" fill=\"#287D56\"/><polygon points=\"124,46 134,33 144,46 134,59\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "VE": {
+    "motif": "Gold–blue–red and arc of eight white stars",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#29466E\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#CE3449\"/><polygon points=\"54,36.8 55.57,40.84 59.9,41.08 56.54,43.82 57.64,48.02 54,45.67 50.36,48.02 51.46,43.82 48.1,41.08 52.43,40.84\" fill=\"#F3F0E8\"/><polygon points=\"73,32.46 74.57,36.5 78.9,36.75 75.54,39.49 76.64,43.68 73,41.33 69.36,43.68 70.46,39.49 67.1,36.75 71.43,36.5\" fill=\"#F3F0E8\"/><polygon points=\"92,28.98 93.57,33.02 97.9,33.27 94.54,36.01 95.64,40.2 92,37.85 88.36,40.2 89.46,36.01 86.1,33.27 90.43,33.02\" fill=\"#F3F0E8\"/><polygon points=\"111,27.05 112.57,31.09 116.9,31.33 113.54,34.07 114.64,38.27 111,35.92 107.36,38.27 108.46,34.07 105.1,31.33 109.43,31.09\" fill=\"#F3F0E8\"/><polygon points=\"130,27.05 131.57,31.09 135.9,31.33 132.54,34.07 133.64,38.27 130,35.92 126.36,38.27 127.46,34.07 124.1,31.33 128.43,31.09\" fill=\"#F3F0E8\"/><polygon points=\"149,28.98 150.57,33.02 154.9,33.27 151.54,36.01 152.64,40.2 149,37.85 145.36,40.2 146.46,36.01 143.1,33.27 147.43,33.02\" fill=\"#F3F0E8\"/><polygon points=\"168,32.46 169.57,36.5 173.9,36.75 170.54,39.49 171.64,43.68 168,41.33 164.36,43.68 165.46,39.49 162.1,36.75 166.43,36.5\" fill=\"#F3F0E8\"/><polygon points=\"187,36.8 188.57,40.84 192.9,41.08 189.54,43.82 190.64,48.02 187,45.67 183.36,48.02 184.46,43.82 181.1,41.08 185.43,40.84\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "CK": {
+    "motif": "Blue ensign and ring of stars",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><svg x=\"0\" y=\"0\" width=\"100\" height=\"76\" viewBox=\"0 0 240 76\" preserveAspectRatio=\"none\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><rect x=\"108\" y=\"0\" width=\"24\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"25\" width=\"240\" height=\"26\" fill=\"#F3F0E8\"/><rect x=\"114\" y=\"0\" width=\"12\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"32\" width=\"240\" height=\"12\" fill=\"#CE3449\"/></svg><polygon points=\"200,33.5 201.14,36.43 204.28,36.61 201.84,38.6 202.65,41.64 200,39.94 197.35,41.64 198.16,38.6 195.72,36.61 198.86,36.43\" fill=\"#F3F0E8\"/><polygon points=\"197.58,44.89 198.72,47.82 201.86,48 199.42,49.99 200.22,53.03 197.58,51.32 194.93,53.03 195.74,49.99 193.3,48 196.44,47.82\" fill=\"#F3F0E8\"/><polygon points=\"190.74,54.31 191.87,57.24 195.02,57.42 192.58,59.41 193.38,62.45 190.74,60.74 188.09,62.45 188.9,59.41 186.46,57.42 189.6,57.24\" fill=\"#F3F0E8\"/><polygon points=\"180.65,60.13 181.79,63.06 184.93,63.24 182.49,65.23 183.3,68.27 180.65,66.56 178.01,68.27 178.81,65.23 176.37,63.24 179.52,63.06\" fill=\"#F3F0E8\"/><polygon points=\"169.07,61.35 170.21,64.28 173.35,64.46 170.91,66.44 171.72,69.49 169.07,67.78 166.43,69.49 167.23,66.44 164.79,64.46 167.94,64.28\" fill=\"#F3F0E8\"/><polygon points=\"158,57.75 159.14,60.68 162.28,60.86 159.84,62.85 160.65,65.89 158,64.18 155.35,65.89 156.16,62.85 153.72,60.86 156.86,60.68\" fill=\"#F3F0E8\"/><polygon points=\"149.35,49.96 150.48,52.89 153.63,53.07 151.19,55.06 151.99,58.1 149.35,56.39 146.7,58.1 147.51,55.06 145.07,53.07 148.21,52.89\" fill=\"#F3F0E8\"/><polygon points=\"144.61,39.32 145.75,42.26 148.89,42.43 146.45,44.42 147.26,47.46 144.61,45.76 141.97,47.46 142.77,44.42 140.33,42.43 143.47,42.26\" fill=\"#F3F0E8\"/><polygon points=\"144.61,27.68 145.75,30.61 148.89,30.79 146.45,32.78 147.26,35.82 144.61,34.11 141.97,35.82 142.77,32.78 140.33,30.79 143.47,30.61\" fill=\"#F3F0E8\"/><polygon points=\"149.35,17.04 150.48,19.98 153.63,20.15 151.19,22.14 151.99,25.18 149.35,23.48 146.7,25.18 147.51,22.14 145.07,20.15 148.21,19.98\" fill=\"#F3F0E8\"/><polygon points=\"158,9.25 159.14,12.19 162.28,12.36 159.84,14.35 160.65,17.39 158,15.69 155.35,17.39 156.16,14.35 153.72,12.36 156.86,12.19\" fill=\"#F3F0E8\"/><polygon points=\"169.07,5.65 170.21,8.59 173.35,8.76 170.91,10.75 171.72,13.79 169.07,12.09 166.43,13.79 167.23,10.75 164.79,8.76 167.94,8.59\" fill=\"#F3F0E8\"/><polygon points=\"180.65,6.87 181.79,9.8 184.93,9.98 182.49,11.97 183.3,15.01 180.65,13.31 178.01,15.01 178.81,11.97 176.37,9.98 179.52,9.8\" fill=\"#F3F0E8\"/><polygon points=\"190.74,12.69 191.87,15.63 195.02,15.8 192.58,17.79 193.38,20.83 190.74,19.13 188.09,20.83 188.9,17.79 186.46,15.8 189.6,15.63\" fill=\"#F3F0E8\"/><polygon points=\"197.58,22.11 198.72,25.05 201.86,25.22 199.42,27.21 200.22,30.25 197.58,28.55 194.93,30.25 195.74,27.21 193.3,25.22 196.44,25.05\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "FJ": {
+    "motif": "Light blue ensign and heraldic shield",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#5C9EC3\"/><svg x=\"0\" y=\"0\" width=\"100\" height=\"76\" viewBox=\"0 0 240 76\" preserveAspectRatio=\"none\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><rect x=\"108\" y=\"0\" width=\"24\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"25\" width=\"240\" height=\"26\" fill=\"#F3F0E8\"/><rect x=\"114\" y=\"0\" width=\"12\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"32\" width=\"240\" height=\"12\" fill=\"#CE3449\"/></svg><path d=\"M154 14H192V36Q190 54 173 63Q156 54 154 36Z\" fill=\"#F3F0E8\"/><rect x=\"161\" y=\"23\" width=\"24\" height=\"9\" fill=\"#CE3449\"/><circle cx=\"173\" cy=\"44\" r=\"8\" fill=\"#CE3449\"/><rect x=\"157\" y=\"34\" width=\"32\" height=\"7\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "FM": {
+    "motif": "Light blue and four white stars",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#5C9EC3\"/><polygon points=\"120,3 122.78,10.17 130.46,10.6 124.5,15.46 126.47,22.9 120,18.73 113.53,22.9 115.5,15.46 109.54,10.6 117.22,10.17\" fill=\"#F3F0E8\"/><polygon points=\"87,27 89.78,34.17 97.46,34.6 91.5,39.46 93.47,46.9 87,42.73 80.53,46.9 82.5,39.46 76.54,34.6 84.22,34.17\" fill=\"#F3F0E8\"/><polygon points=\"153,27 155.78,34.17 163.46,34.6 157.5,39.46 159.47,46.9 153,42.73 146.53,46.9 148.5,39.46 142.54,34.6 150.22,34.17\" fill=\"#F3F0E8\"/><polygon points=\"120,51 122.78,58.17 130.46,58.6 124.5,63.46 126.47,70.9 120,66.73 113.53,70.9 115.5,63.46 109.54,58.6 117.22,58.17\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "KI": {
+    "motif": "Red sky, golden sun and bird, blue/white sea",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><polygon points=\"120,15 123.85,22.67 130.33,17.06 130.95,25.61 139.09,22.91 136.39,31.05 144.94,31.67 139.33,38.15 147,42 139.33,45.85 144.94,52.33 136.39,52.95 139.09,61.09 130.95,58.39 130.33,66.94 123.85,61.33 120,69 116.15,61.33 109.67,66.94 109.05,58.39 100.91,61.09 103.61,52.95 95.06,52.33 100.67,45.85 93,42 100.67,38.15 95.06,31.67 103.61,31.05 100.91,22.91 109.05,25.61 109.67,17.06 116.15,22.67\" fill=\"#E8BC3B\"/><circle cx=\"120\" cy=\"42\" r=\"15.12\" fill=\"#E8BC3B\"/><path d=\"M84 1Q105 -5 120 15Q135 -5 156 1L132 24L120 35L108 24Z\" fill=\"#E8BC3B\"/><path d=\"M0 48Q30 41 60 48T120 48T180 48T240 48V76H0Z\" fill=\"#376AA0\"/><path d=\"M0 59Q30 54 60 59T120 59T180 59T240 59V76H0Z\" fill=\"#F3F0E8\"/><path d=\"M0 68Q30 63 60 68T120 68T180 68T240 68V76H0Z\" fill=\"#376AA0\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "MH": {
+    "motif": "Blue with rising white/orange bands and large star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><polygon points=\"0,76 240,5 240,30\" fill=\"#F3F0E8\"/><polygon points=\"0,76 240,30 240,49\" fill=\"#DC873D\"/><polygon points=\"43,2 45.37,17.08 53.33,4.06 49.75,18.9 62.09,9.91 53.1,22.25 67.94,18.67 54.92,26.63 70,29 54.92,31.37 67.94,39.33 53.1,35.75 62.09,48.09 49.75,39.1 53.33,53.94 45.37,40.92 43,56 40.63,40.92 32.67,53.94 36.25,39.1 23.91,48.09 32.9,35.75 18.06,39.33 31.08,31.37 16,29 31.08,26.63 18.06,18.67 32.9,22.25 23.91,9.91 36.25,18.9 32.67,4.06 40.63,17.08\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "NR": {
+    "motif": "Blue field, gold equator and white star below",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><rect x=\"0\" y=\"33\" width=\"240\" height=\"8\" fill=\"#E8BC3B\"/><polygon points=\"61,39 63.56,47.44 70,41.41 68,50 76.59,48 70.56,54.44 79,57 70.56,59.56 76.59,66 68,64 70,72.59 63.56,66.56 61,75 58.44,66.56 52,72.59 54,64 45.41,66 51.44,59.56 43,57 51.44,54.44 45.41,48 54,50 52,41.41 58.44,47.44\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "NU": {
+    "motif": "Gold field, compact Union cross and blue star disc",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#E8BC3B\"/><svg x=\"0\" y=\"0\" width=\"102\" height=\"76\" viewBox=\"0 0 240 76\" preserveAspectRatio=\"none\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><rect x=\"108\" y=\"0\" width=\"24\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"25\" width=\"240\" height=\"26\" fill=\"#F3F0E8\"/><rect x=\"114\" y=\"0\" width=\"12\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"32\" width=\"240\" height=\"12\" fill=\"#CE3449\"/></svg><circle cx=\"51\" cy=\"38\" r=\"14\" fill=\"#29466E\"/><polygon points=\"51,27 53.78,34.17 61.46,34.6 55.5,39.46 57.47,46.9 51,42.73 44.53,46.9 46.5,39.46 40.54,34.6 48.22,34.17\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "PG": {
+    "motif": "Red and black diagonal, gold bird and white stars",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#20252A\"/><polygon points=\"0,0 240,0 240,76\" fill=\"#CE3449\"/><path d=\"M136 14Q157 8 172 28Q187 8 208 14L184 37L172 48L160 37Z\" fill=\"#E8BC3B\"/><polygon points=\"38,33 40.53,39.52 47.51,39.91 42.09,44.33 43.88,51.09 38,47.3 32.12,51.09 33.91,44.33 28.49,39.91 35.47,39.52\" fill=\"#F3F0E8\"/><polygon points=\"68,49 70.02,54.22 75.61,54.53 71.27,58.06 72.7,63.47 68,60.44 63.3,63.47 64.73,58.06 60.39,54.53 65.98,54.22\" fill=\"#F3F0E8\"/><polygon points=\"25,59 26.52,62.91 30.71,63.15 27.45,65.8 28.53,69.85 25,67.58 21.47,69.85 22.55,65.8 19.29,63.15 23.48,62.91\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "PW": {
+    "motif": "Sky-blue field and offset gold moon",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#5C9EC3\"/><circle cx=\"99\" cy=\"38\" r=\"32\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "SB": {
+    "motif": "Blue and green with gold diagonal and white stars",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#287D56\"/><polygon points=\"0,0 240,0 0,76\" fill=\"#29466E\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"13\"/><polygon points=\"29,7 31.02,12.22 36.61,12.53 32.27,16.06 33.7,21.47 29,18.44 24.3,21.47 25.73,16.06 21.39,12.53 26.98,12.22\" fill=\"#F3F0E8\"/><polygon points=\"61,7 63.02,12.22 68.61,12.53 64.27,16.06 65.7,21.47 61,18.44 56.3,21.47 57.73,16.06 53.39,12.53 58.98,12.22\" fill=\"#F3F0E8\"/><polygon points=\"45,24 47.02,29.22 52.61,29.53 48.27,33.06 49.7,38.47 45,35.44 40.3,38.47 41.73,33.06 37.39,29.53 42.98,29.22\" fill=\"#F3F0E8\"/><polygon points=\"28,41 30.02,46.22 35.61,46.53 31.27,50.06 32.7,55.47 28,52.44 23.3,55.47 24.73,50.06 20.39,46.53 25.98,46.22\" fill=\"#F3F0E8\"/><polygon points=\"61,41 63.02,46.22 68.61,46.53 64.27,50.06 65.7,55.47 61,52.44 56.3,55.47 57.73,50.06 53.39,46.53 58.98,46.22\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "TO": {
+    "motif": "Red field, white canton and red cross",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"0\" width=\"88\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"35\" y=\"15\" width=\"18\" height=\"46\" fill=\"#CE3449\"/><rect x=\"21\" y=\"29\" width=\"46\" height=\"18\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "TV": {
+    "motif": "Sky blue ensign with gold star cluster",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#5C9EC3\"/><svg x=\"0\" y=\"0\" width=\"100\" height=\"76\" viewBox=\"0 0 240 76\" preserveAspectRatio=\"none\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><rect x=\"108\" y=\"0\" width=\"24\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"25\" width=\"240\" height=\"26\" fill=\"#F3F0E8\"/><rect x=\"114\" y=\"0\" width=\"12\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"32\" width=\"240\" height=\"12\" fill=\"#CE3449\"/></svg><polygon points=\"133,53 134.77,57.56 139.66,57.84 135.86,60.93 137.11,65.66 133,63.01 128.89,65.66 130.14,60.93 126.34,57.84 131.23,57.56\" fill=\"#E8BC3B\"/><polygon points=\"151,34 152.77,38.56 157.66,38.84 153.86,41.93 155.11,46.66 151,44.01 146.89,46.66 148.14,41.93 144.34,38.84 149.23,38.56\" fill=\"#E8BC3B\"/><polygon points=\"164,53 165.77,57.56 170.66,57.84 166.86,60.93 168.11,65.66 164,63.01 159.89,65.66 161.14,60.93 157.34,57.84 162.23,57.56\" fill=\"#E8BC3B\"/><polygon points=\"168,14 169.77,18.56 174.66,18.84 170.86,21.93 172.11,26.66 168,24.01 163.89,26.66 165.14,21.93 161.34,18.84 166.23,18.56\" fill=\"#E8BC3B\"/><polygon points=\"186,34 187.77,38.56 192.66,38.84 188.86,41.93 190.11,46.66 186,44.01 181.89,46.66 183.14,41.93 179.34,38.84 184.23,38.56\" fill=\"#E8BC3B\"/><polygon points=\"199,6 200.77,10.56 205.66,10.84 201.86,13.93 203.11,18.66 199,16.01 194.89,18.66 196.14,13.93 192.34,10.84 197.23,10.56\" fill=\"#E8BC3B\"/><polygon points=\"207,45 208.77,49.56 213.66,49.84 209.86,52.93 211.11,57.66 207,55.01 202.89,57.66 204.14,52.93 200.34,49.84 205.23,49.56\" fill=\"#E8BC3B\"/><polygon points=\"218,22 219.77,26.56 224.66,26.84 220.86,29.93 222.11,34.66 218,32.01 213.89,34.66 215.14,29.93 211.34,26.84 216.23,26.56\" fill=\"#E8BC3B\"/><polygon points=\"229,58 230.77,62.56 235.66,62.84 231.86,65.93 233.11,70.66 229,68.01 224.89,70.66 226.14,65.93 222.34,62.84 227.23,62.56\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "VU": {
+    "motif": "Red/green with gold-outlined black Y and tusk",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"38.05\" fill=\"#CE3449\"/><rect x=\"0\" y=\"38\" width=\"240\" height=\"38.05\" fill=\"#287D56\"/><polygon points=\"0,0 113,27 240,27 240,49 113,49 0,76\" fill=\"#E8BC3B\"/><polygon points=\"0,8 110,32 240,32 240,44 110,44 0,68\" fill=\"#20252A\"/><circle cx=\"37\" cy=\"38\" r=\"21\" fill=\"#E8BC3B\"/><circle cx=\"45.82\" cy=\"35.48\" r=\"17.22\" fill=\"#20252A\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "WS": {
+    "motif": "Red field, blue canton with Southern Cross",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"0\" width=\"104\" height=\"76\" fill=\"#29466E\"/><polygon points=\"52,4 54.53,10.52 61.51,10.91 56.09,15.33 57.88,22.09 52,18.3 46.12,22.09 47.91,15.33 42.49,10.91 49.47,10.52\" fill=\"#F3F0E8\"/><polygon points=\"29,26 31.53,32.52 38.51,32.91 33.09,37.33 34.88,44.09 29,40.3 23.12,44.09 24.91,37.33 19.49,32.91 26.47,32.52\" fill=\"#F3F0E8\"/><polygon points=\"77,28 79.02,33.22 84.61,33.53 80.27,37.06 81.7,42.47 77,39.44 72.3,42.47 73.73,37.06 69.39,33.53 74.98,33.22\" fill=\"#F3F0E8\"/><polygon points=\"52,52 54.78,59.17 62.46,59.6 56.5,64.46 58.47,71.9 52,67.73 45.53,71.9 47.5,64.46 41.54,59.6 49.22,59.17\" fill=\"#F3F0E8\"/><polygon points=\"67,43 68.26,46.26 71.76,46.45 69.04,48.66 69.94,52.05 67,50.15 64.06,52.05 64.96,48.66 62.24,46.45 65.74,46.26\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "AI": {
+    "motif": "Blue ensign, white shield and three orange dolphin-like arcs",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><svg x=\"0\" y=\"0\" width=\"100\" height=\"76\" viewBox=\"0 0 240 76\" preserveAspectRatio=\"none\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><rect x=\"108\" y=\"0\" width=\"24\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"25\" width=\"240\" height=\"26\" fill=\"#F3F0E8\"/><rect x=\"114\" y=\"0\" width=\"12\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"32\" width=\"240\" height=\"12\" fill=\"#CE3449\"/></svg><path d=\"M153 14H191V36Q189 54 172 63Q155 54 153 36Z\" fill=\"#F3F0E8\"/><path transform=\"rotate(0 172 38)\" d=\"M158 38Q168 21 181 35Q170 32 163 46Z\" fill=\"#DC873D\"/><path transform=\"rotate(120 172 38)\" d=\"M158 38Q168 21 181 35Q170 32 163 46Z\" fill=\"#DC873D\"/><path transform=\"rotate(240 172 38)\" d=\"M158 38Q168 21 181 35Q170 32 163 46Z\" fill=\"#DC873D\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "AQ": {
+    "motif": "Polar ice and blue/white mountain geometry",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#5C9EC3\"/><polygon points=\"0,76 120,8 240,76\" fill=\"#F3F0E8\"/><polygon points=\"120,8 156,47 135,39 120,57 105,39 87,47\" fill=\"#29466E\"/>",
+    "reference_type": "geographic motif; no official sovereign flag"
+  },
+  "AS": {
+    "motif": "Blue, red-edged white arrow and heraldic bird",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><polygon points=\"240,0 73,38 240,76\" fill=\"#CE3449\"/><polygon points=\"240,8 94,38 240,68\" fill=\"#F3F0E8\"/><path d=\"M146 25Q167 19 182 39Q197 19 218 25L194 48L182 59L170 48Z\" fill=\"#8D6A43\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "BL": {
+    "motif": "French tricolor accents and gold fleurs-de-lis reference",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"0\" width=\"48\" height=\"76\" fill=\"#29466E\"/><rect x=\"192\" y=\"0\" width=\"48\" height=\"76\" fill=\"#CE3449\"/><circle cx=\"133\" cy=\"38\" r=\"10\" fill=\"#E8BC3B\"/><circle cx=\"124.017\" cy=\"50.3637\" r=\"10\" fill=\"#E8BC3B\"/><circle cx=\"109.483\" cy=\"45.6412\" r=\"10\" fill=\"#E8BC3B\"/><circle cx=\"109.483\" cy=\"30.3588\" r=\"10\" fill=\"#E8BC3B\"/><circle cx=\"124.017\" cy=\"25.6363\" r=\"10\" fill=\"#E8BC3B\"/><circle cx=\"120\" cy=\"38\" r=\"5\" fill=\"#F3F0E8\"/>",
+    "reference_type": "parent palette and local heraldic reference"
+  },
+  "BM": {
+    "motif": "Red ensign and heraldic white shield",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><svg x=\"0\" y=\"0\" width=\"100\" height=\"76\" viewBox=\"0 0 240 76\" preserveAspectRatio=\"none\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><rect x=\"108\" y=\"0\" width=\"24\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"25\" width=\"240\" height=\"26\" fill=\"#F3F0E8\"/><rect x=\"114\" y=\"0\" width=\"12\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"32\" width=\"240\" height=\"12\" fill=\"#CE3449\"/></svg><path d=\"M154 14H192V36Q190 54 173 63Q156 54 154 36Z\" fill=\"#F3F0E8\"/><rect x=\"161\" y=\"23\" width=\"24\" height=\"9\" fill=\"#CE3449\"/><circle cx=\"173\" cy=\"44\" r=\"8\" fill=\"#CE3449\"/><path d=\"M137 17Q158 11 173 31Q188 11 209 17L185 40L173 51L161 40Z\" fill=\"#8D6A43\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "BQ": {
+    "motif": "Dutch Caribbean palette with three island diamonds",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><rect x=\"0\" y=\"0\" width=\"240\" height=\"18\" fill=\"#CE3449\"/><rect x=\"0\" y=\"18\" width=\"240\" height=\"14\" fill=\"#F3F0E8\"/><polygon points=\"49,53 65,38 81,53 65,68\" fill=\"#E8BC3B\"/><polygon points=\"104,53 120,38 136,53 120,68\" fill=\"#F3F0E8\"/><polygon points=\"159,53 175,38 191,53 175,68\" fill=\"#CE3449\"/>",
+    "reference_type": "grouping; no single flag"
+  },
+  "BV": {
+    "motif": "Norwegian cross, polar accent",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><rect x=\"64.5\" y=\"0\" width=\"21\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"27.5\" width=\"240\" height=\"21\" fill=\"#F3F0E8\"/><rect x=\"70\" y=\"0\" width=\"10\" height=\"76\" fill=\"#29466E\"/><rect x=\"0\" y=\"33\" width=\"240\" height=\"10\" fill=\"#29466E\"/><polygon points=\"169,38 190,14 211,38 190,62\" fill=\"#F3F0E8\"/>",
+    "reference_type": "parent palette and geographic motif"
+  },
+  "CC": {
+    "motif": "Green, gold crescent and island palm",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#287D56\"/><circle cx=\"119\" cy=\"38\" r=\"25\" fill=\"#E8BC3B\"/><circle cx=\"129.5\" cy=\"35\" r=\"20.5\" fill=\"#287D56\"/><circle cx=\"36\" cy=\"38\" r=\"27\" fill=\"#E8BC3B\"/><path d=\"M36 61L38 31\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><path d=\"M38 31L11 32\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><path d=\"M38 31L19 18\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><path d=\"M38 31L36 13\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><path d=\"M38 31L56 19\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><path d=\"M38 31L63 33\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><polygon points=\"202,19 205.71,30.3 216.85,26.15 210.34,36.1 220.52,42.23 208.68,43.33 210.24,55.12 202,46.55 193.76,55.12 195.32,43.33 183.48,42.23 193.66,36.1 187.15,26.15 198.29,30.3\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "CX": {
+    "motif": "Blue/green diagonal, gold disc and bird",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#376AA0\"/><polygon points=\"0,0 240,0 240,76\" fill=\"#287D56\"/><circle cx=\"120\" cy=\"38\" r=\"22\" fill=\"#E8BC3B\"/><path d=\"M149 7Q170 1 185 21Q200 1 221 7L197 30L185 41L173 30Z\" fill=\"#E8BC3B\"/><polygon points=\"40,45 42.34,52.13 49.38,49.52 45.26,55.8 51.7,59.67 44.22,60.37 45.21,67.81 40,62.4 34.79,67.81 35.78,60.37 28.3,59.67 34.74,55.8 30.62,49.52 37.66,52.13\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "FK": {
+    "motif": "Blue ensign and white sheep/ship abstraction",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><svg x=\"0\" y=\"0\" width=\"100\" height=\"76\" viewBox=\"0 0 240 76\" preserveAspectRatio=\"none\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><rect x=\"108\" y=\"0\" width=\"24\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"25\" width=\"240\" height=\"26\" fill=\"#F3F0E8\"/><rect x=\"114\" y=\"0\" width=\"12\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"32\" width=\"240\" height=\"12\" fill=\"#CE3449\"/></svg><path d=\"M154 14H192V36Q190 54 173 63Q156 54 154 36Z\" fill=\"#F3F0E8\"/><polygon points=\"145,48 205,48 192,61 157,61\" fill=\"#376AA0\"/><polygon points=\"171,16 171,43 148,43\" fill=\"#376AA0\"/><polygon points=\"177,21 197,43 177,43\" fill=\"#376AA0\"/><circle cx=\"171\" cy=\"17\" r=\"8\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "FO": {
+    "motif": "Red cross edged in blue on white",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"63\" y=\"0\" width=\"24\" height=\"76\" fill=\"#376AA0\"/><rect x=\"0\" y=\"26\" width=\"240\" height=\"24\" fill=\"#376AA0\"/><rect x=\"69\" y=\"0\" width=\"12\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"32\" width=\"240\" height=\"12\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "GF": {
+    "motif": "Green/gold diagonal and red star",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#E8BC3B\"/><polygon points=\"0,0 240,0 0,76\" fill=\"#287D56\"/><polygon points=\"120,13 126.32,29.3 143.78,30.27 130.22,41.32 134.69,58.23 120,48.75 105.31,58.23 109.78,41.32 96.22,30.27 113.68,29.3\" fill=\"#CE3449\"/>",
+    "reference_type": "local unofficial flag reference"
+  },
+  "GG": {
+    "motif": "Red St George cross with gold cross inset",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"107.5\" y=\"0\" width=\"25\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"25.5\" width=\"240\" height=\"25\" fill=\"#CE3449\"/><rect x=\"115\" y=\"0\" width=\"10\" height=\"76\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"33\" width=\"240\" height=\"10\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "GI": {
+    "motif": "White/red fields with red castle and gold key",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"52\" width=\"240\" height=\"24\" fill=\"#CE3449\"/><path d=\"M91 50V21H101V12H111V21H129V12H139V21H149V50Z\" fill=\"#CE3449\"/><rect x=\"115\" y=\"36\" width=\"10\" height=\"14\" fill=\"#F3F0E8\"/><circle cx=\"120\" cy=\"58\" r=\"7\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"4\"/><path d=\"M120 65L120 74\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"4\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "GL": {
+    "motif": "Offset red/white disc and bicolor",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"38.05\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"38\" width=\"240\" height=\"38.05\" fill=\"#CE3449\"/><circle cx=\"88\" cy=\"38\" r=\"32\" fill=\"#F3F0E8\"/><path d=\"M56 38A32 32 0 0 1 120 38Z\" fill=\"#CE3449\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "GP": {
+    "motif": "Dark field with sun and green sugarcane abstraction",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#20252A\"/><rect x=\"0\" y=\"0\" width=\"240\" height=\"15\" fill=\"#29466E\"/><polygon points=\"78,16 81.85,23.67 88.33,18.06 88.95,26.61 97.09,23.91 94.39,32.05 102.94,32.67 97.33,39.15 105,43 97.33,46.85 102.94,53.33 94.39,53.95 97.09,62.09 88.95,59.39 88.33,67.94 81.85,62.33 78,70 74.15,62.33 67.67,67.94 67.05,59.39 58.91,62.09 61.61,53.95 53.06,53.33 58.67,46.85 51,43 58.67,39.15 53.06,32.67 61.61,32.05 58.91,23.91 67.05,26.61 67.67,18.06 74.15,23.67\" fill=\"#E8BC3B\"/><circle cx=\"78\" cy=\"43\" r=\"15.12\" fill=\"#E8BC3B\"/><path d=\"M152 66L158 18\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"8\"/><path d=\"M158 42L186 20\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><path d=\"M154 49L127 24\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/>",
+    "reference_type": "local unofficial flag reference"
+  },
+  "GS": {
+    "motif": "Blue ensign with simplified heraldic mountain/ice shield",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><svg x=\"0\" y=\"0\" width=\"100\" height=\"76\" viewBox=\"0 0 240 76\" preserveAspectRatio=\"none\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><rect x=\"108\" y=\"0\" width=\"24\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"25\" width=\"240\" height=\"26\" fill=\"#F3F0E8\"/><rect x=\"114\" y=\"0\" width=\"12\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"32\" width=\"240\" height=\"12\" fill=\"#CE3449\"/></svg><path d=\"M154 14H192V36Q190 54 173 63Q156 54 154 36Z\" fill=\"#F3F0E8\"/><polygon points=\"156,51 173,20 190,51\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "GU": {
+    "motif": "Blue/red border with almond-shaped seal and palm",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><rect x=\"7\" y=\"7\" width=\"226\" height=\"62\" fill=\"#29466E\"/><polygon points=\"82,38 120,7 158,38 120,69\" fill=\"#5C9EC3\"/><polygon points=\"90,48 120,36 150,48 120,65\" fill=\"#DC873D\"/><path d=\"M120 57L122 27\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><path d=\"M122 27L95 28\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><path d=\"M122 27L103 14\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><path d=\"M122 27L120 9\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><path d=\"M122 27L140 15\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><path d=\"M122 27L147 29\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "HM": {
+    "motif": "Australian blue, Southern Cross and polar diamond",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><polygon points=\"39,13 40.87,19.13 46.82,16.77 43.19,22.04 48.75,25.23 42.36,25.68 43.34,32.01 39,27.3 34.66,32.01 35.64,25.68 29.25,25.23 34.81,22.04 31.18,16.77 37.13,19.13\" fill=\"#F3F0E8\"/><polygon points=\"72,13 73.87,19.13 79.82,16.77 76.19,22.04 81.75,25.23 75.36,25.68 76.34,32.01 72,27.3 67.66,32.01 68.64,25.68 62.25,25.23 67.81,22.04 64.18,16.77 70.13,19.13\" fill=\"#F3F0E8\"/><polygon points=\"105,13 106.87,19.13 112.82,16.77 109.19,22.04 114.75,25.23 108.36,25.68 109.34,32.01 105,27.3 100.66,32.01 101.64,25.68 95.25,25.23 100.81,22.04 97.18,16.77 103.13,19.13\" fill=\"#F3F0E8\"/><polygon points=\"140,45 180,20 220,45 180,70\" fill=\"#F3F0E8\"/>",
+    "reference_type": "parent palette and geographic motif"
+  },
+  "IM": {
+    "motif": "Red field with three radial legs abstraction",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><path transform=\"rotate(0 120 38)\" d=\"M120 38L120 13H143V22H130V45Z\" fill=\"#F3F0E8\"/><path transform=\"rotate(120 120 38)\" d=\"M120 38L120 13H143V22H130V45Z\" fill=\"#F3F0E8\"/><path transform=\"rotate(240 120 38)\" d=\"M120 38L120 13H143V22H130V45Z\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "IO": {
+    "motif": "Blue/white waves, compact Union cross and palm",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#376AA0\"/><path d=\"M0 12Q30 5 60 12T120 12T180 12T240 12V76H0Z\" fill=\"#F3F0E8\"/><path d=\"M0 23Q30 16 60 23T120 23T180 23T240 23V76H0Z\" fill=\"#376AA0\"/><path d=\"M0 34Q30 27 60 34T120 34T180 34T240 34V76H0Z\" fill=\"#F3F0E8\"/><path d=\"M0 45Q30 38 60 45T120 45T180 45T240 45V76H0Z\" fill=\"#376AA0\"/><path d=\"M0 56Q30 49 60 56T120 56T180 56T240 56V76H0Z\" fill=\"#F3F0E8\"/><path d=\"M0 67Q30 60 60 67T120 67T180 67T240 67V76H0Z\" fill=\"#376AA0\"/><svg x=\"0\" y=\"0\" width=\"95\" height=\"76\" viewBox=\"0 0 240 76\" preserveAspectRatio=\"none\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><rect x=\"108\" y=\"0\" width=\"24\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"25\" width=\"240\" height=\"26\" fill=\"#F3F0E8\"/><rect x=\"114\" y=\"0\" width=\"12\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"32\" width=\"240\" height=\"12\" fill=\"#CE3449\"/></svg><path d=\"M177 63L179 33\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><path d=\"M179 33L152 34\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><path d=\"M179 33L160 20\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><path d=\"M179 33L177 15\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><path d=\"M179 33L197 21\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/><path d=\"M179 33L204 35\" fill=\"none\" stroke=\"#287D56\" stroke-width=\"7\"/>",
+    "reference_type": "territorial flag reference; geographic status may evolve"
+  },
+  "JE": {
+    "motif": "Red saltire and heraldic crest",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#F3F0E8\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"17\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"17\"/><path d=\"M101 -4H139V18Q137 36 120 45Q103 36 101 18Z\" fill=\"#CE3449\"/><rect x=\"108\" y=\"5\" width=\"24\" height=\"9\" fill=\"#E8BC3B\"/><circle cx=\"120\" cy=\"26\" r=\"8\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "KY": {
+    "motif": "Blue ensign and shield with green/red accents",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><svg x=\"0\" y=\"0\" width=\"100\" height=\"76\" viewBox=\"0 0 240 76\" preserveAspectRatio=\"none\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><rect x=\"108\" y=\"0\" width=\"24\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"25\" width=\"240\" height=\"26\" fill=\"#F3F0E8\"/><rect x=\"114\" y=\"0\" width=\"12\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"32\" width=\"240\" height=\"12\" fill=\"#CE3449\"/></svg><path d=\"M154 14H192V36Q190 54 173 63Q156 54 154 36Z\" fill=\"#F3F0E8\"/><rect x=\"157\" y=\"19\" width=\"32\" height=\"13\" fill=\"#CE3449\"/><polygon points=\"161,37 162.52,40.91 166.71,41.15 163.45,43.8 164.53,47.85 161,45.58 157.47,47.85 158.55,43.8 155.29,41.15 159.48,40.91\" fill=\"#287D56\"/><polygon points=\"173,37 174.52,40.91 178.71,41.15 175.45,43.8 176.53,47.85 173,45.58 169.47,47.85 170.55,43.8 167.29,41.15 171.48,40.91\" fill=\"#287D56\"/><polygon points=\"185,37 186.52,40.91 190.71,41.15 187.45,43.8 188.53,47.85 185,45.58 181.47,47.85 182.55,43.8 179.29,41.15 183.48,40.91\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "MF": {
+    "motif": "French tricolor, island wave",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"0\" width=\"48\" height=\"76\" fill=\"#29466E\"/><rect x=\"192\" y=\"0\" width=\"48\" height=\"76\" fill=\"#CE3449\"/><path d=\"M0 54Q30 45 60 54T120 54T180 54T240 54V76H0Z\" fill=\"#5C9EC3\"/>",
+    "reference_type": "parent palette and geographic motif"
+  },
+  "MP": {
+    "motif": "Blue, white star and latte stone abstraction",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#5C9EC3\"/><path d=\"M100 59L110 23H130L140 59Z\" fill=\"#8D6A43\"/><circle cx=\"120\" cy=\"18\" r=\"15\" fill=\"#8D6A43\"/><polygon points=\"120,12 125.81,27 141.87,27.89 129.41,38.06 133.52,53.61 120,44.89 106.48,53.61 110.59,38.06 98.13,27.89 114.19,27\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "MQ": {
+    "motif": "Red triangle, green and black bands (2023 local flag)",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"38.05\" fill=\"#287D56\"/><rect x=\"0\" y=\"38\" width=\"240\" height=\"38.05\" fill=\"#20252A\"/><polygon points=\"0,0 111,38 0,76\" fill=\"#CE3449\"/>",
+    "reference_type": "local flag reference"
+  },
+  "MS": {
+    "motif": "Blue ensign and green-clad figure/cross abstraction",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><svg x=\"0\" y=\"0\" width=\"100\" height=\"76\" viewBox=\"0 0 240 76\" preserveAspectRatio=\"none\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><rect x=\"108\" y=\"0\" width=\"24\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"25\" width=\"240\" height=\"26\" fill=\"#F3F0E8\"/><rect x=\"114\" y=\"0\" width=\"12\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"32\" width=\"240\" height=\"12\" fill=\"#CE3449\"/></svg><path d=\"M153 14H191V36Q189 54 172 63Q155 54 153 36Z\" fill=\"#F3F0E8\"/><rect x=\"167\" y=\"13\" width=\"8\" height=\"50\" fill=\"#20252A\"/><rect x=\"152\" y=\"23\" width=\"38\" height=\"7\" fill=\"#20252A\"/><circle cx=\"185\" cy=\"28\" r=\"8\" fill=\"#287D56\"/><polygon points=\"185,35 197,60 175,60\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "NC": {
+    "motif": "Blue–red–green, yellow disc and black flèche faîtière",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"25.3833\" fill=\"#376AA0\"/><rect x=\"0\" y=\"25.3333\" width=\"240\" height=\"25.3833\" fill=\"#CE3449\"/><rect x=\"0\" y=\"50.6667\" width=\"240\" height=\"25.3833\" fill=\"#287D56\"/><circle cx=\"92\" cy=\"38\" r=\"30\" fill=\"#E8BC3B\"/><path d=\"M92 14L92 62\" fill=\"none\" stroke=\"#20252A\" stroke-width=\"6\"/><polygon points=\"83,31 102,25 92,14\" fill=\"#20252A\"/><polygon points=\"82,48 102,48 92,57\" fill=\"#20252A\"/>",
+    "reference_type": "Kanak flag reference; alongside French flag"
+  },
+  "NF": {
+    "motif": "Green–white–green with Norfolk pine silhouette",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#287D56\"/><rect x=\"80\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"160\" y=\"0\" width=\"80.05\" height=\"76\" fill=\"#287D56\"/><path d=\"M120 8L134 24H128L143 39H135L151 55H125V69H115V55H89L105 39H97L112 24H106Z\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "PF": {
+    "motif": "Red-white-red, canoe and wave abstraction",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"15\" width=\"240\" height=\"46\" fill=\"#F3F0E8\"/><polygon points=\"120,9 123.97,15.19 130.5,11.81 130.84,19.16 138.19,19.5 134.81,26.03 141,30 134.81,33.97 138.19,40.5 130.84,40.84 130.5,48.19 123.97,44.81 120,51 116.03,44.81 109.5,48.19 109.16,40.84 101.81,40.5 105.19,33.97 99,30 105.19,26.03 101.81,19.5 109.16,19.16 109.5,11.81 116.03,15.19\" fill=\"#E8BC3B\"/><circle cx=\"120\" cy=\"30\" r=\"11.76\" fill=\"#E8BC3B\"/><polygon points=\"92,46 152,46 139,59 104,59\" fill=\"#CE3449\"/><polygon points=\"118,14 118,41 95,41\" fill=\"#CE3449\"/><polygon points=\"124,19 144,41 124,41\" fill=\"#CE3449\"/><path d=\"M0 57Q30 52 60 57T120 57T180 57T240 57V76H0Z\" fill=\"#376AA0\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "PM": {
+    "motif": "Blue maritime field, gold ship and colored heraldic strips",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#376AA0\"/><rect x=\"0\" y=\"0\" width=\"43\" height=\"26\" fill=\"#CE3449\"/><rect x=\"0\" y=\"26\" width=\"43\" height=\"25\" fill=\"#E8BC3B\"/><rect x=\"0\" y=\"51\" width=\"43\" height=\"25\" fill=\"#F3F0E8\"/><polygon points=\"113,46 173,46 160,59 125,59\" fill=\"#E8BC3B\"/><polygon points=\"139,14 139,41 116,41\" fill=\"#E8BC3B\"/><polygon points=\"145,19 165,41 145,41\" fill=\"#E8BC3B\"/>",
+    "reference_type": "local unofficial flag reference"
+  },
+  "PN": {
+    "motif": "Blue ensign and shield with maritime anchor abstraction",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><svg x=\"0\" y=\"0\" width=\"100\" height=\"76\" viewBox=\"0 0 240 76\" preserveAspectRatio=\"none\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><rect x=\"108\" y=\"0\" width=\"24\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"25\" width=\"240\" height=\"26\" fill=\"#F3F0E8\"/><rect x=\"114\" y=\"0\" width=\"12\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"32\" width=\"240\" height=\"12\" fill=\"#CE3449\"/></svg><path d=\"M154 14H192V36Q190 54 173 63Q156 54 154 36Z\" fill=\"#F3F0E8\"/><rect x=\"161\" y=\"23\" width=\"24\" height=\"9\" fill=\"#287D56\"/><circle cx=\"173\" cy=\"44\" r=\"8\" fill=\"#287D56\"/><path d=\"M173 22L173 56\" fill=\"none\" stroke=\"#8D6A43\" stroke-width=\"5\"/><circle cx=\"173\" cy=\"20\" r=\"6\" fill=\"none\" stroke=\"#8D6A43\" stroke-width=\"4\"/><path d=\"M153 43Q173 68 193 43L186 57H160Z\" fill=\"#8D6A43\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "RE": {
+    "motif": "Blue field, red volcano and gold rays",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#376AA0\"/><polygon points=\"120,76 20,0 28,0\" fill=\"#E8BC3B\"/><polygon points=\"120,76 68,0 76,0\" fill=\"#E8BC3B\"/><polygon points=\"120,76 116,0 124,0\" fill=\"#E8BC3B\"/><polygon points=\"120,76 164,0 172,0\" fill=\"#E8BC3B\"/><polygon points=\"120,76 212,0 220,0\" fill=\"#E8BC3B\"/><polygon points=\"0,76 120,13 240,76\" fill=\"#CE3449\"/>",
+    "reference_type": "local unofficial Lo Mavéli flag reference"
+  },
+  "SH": {
+    "motif": "Blue ensign and shield with plover and ship",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><svg x=\"0\" y=\"0\" width=\"100\" height=\"76\" viewBox=\"0 0 240 76\" preserveAspectRatio=\"none\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><rect x=\"108\" y=\"0\" width=\"24\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"25\" width=\"240\" height=\"26\" fill=\"#F3F0E8\"/><rect x=\"114\" y=\"0\" width=\"12\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"32\" width=\"240\" height=\"12\" fill=\"#CE3449\"/></svg><path d=\"M154 14H192V36Q190 54 173 63Q156 54 154 36Z\" fill=\"#F3F0E8\"/><path d=\"M137 7Q158 1 173 21Q188 1 209 7L185 30L173 41L161 30Z\" fill=\"#8D6A43\"/><polygon points=\"145,52 205,52 192,65 157,65\" fill=\"#376AA0\"/><polygon points=\"171,20 171,47 148,47\" fill=\"#376AA0\"/><polygon points=\"177,25 197,47 177,47\" fill=\"#376AA0\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "SJ": {
+    "motif": "Norwegian cross with snow-white polar motif",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><rect x=\"64.5\" y=\"0\" width=\"21\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"27.5\" width=\"240\" height=\"21\" fill=\"#F3F0E8\"/><rect x=\"70\" y=\"0\" width=\"10\" height=\"76\" fill=\"#29466E\"/><rect x=\"0\" y=\"33\" width=\"240\" height=\"10\" fill=\"#29466E\"/><polygon points=\"185,15 190.52,28.44 204.92,26.5 196.04,38 204.92,49.5 190.52,47.56 185,61 179.48,47.56 165.08,49.5 173.96,38 165.08,26.5 179.48,28.44\" fill=\"#F3F0E8\"/>",
+    "reference_type": "parent palette and geographic motif"
+  },
+  "SX": {
+    "motif": "Red and blue with white triangle and crest",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"38.05\" fill=\"#CE3449\"/><rect x=\"0\" y=\"38\" width=\"240\" height=\"38.05\" fill=\"#376AA0\"/><polygon points=\"0,0 121,38 0,76\" fill=\"#F3F0E8\"/><path d=\"M24 14H62V36Q60 54 43 63Q26 54 24 36Z\" fill=\"#5C9EC3\"/><rect x=\"31\" y=\"23\" width=\"24\" height=\"9\" fill=\"#DC873D\"/><circle cx=\"43\" cy=\"44\" r=\"8\" fill=\"#DC873D\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "TC": {
+    "motif": "Blue ensign, gold shield and simplified shell",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><svg x=\"0\" y=\"0\" width=\"100\" height=\"76\" viewBox=\"0 0 240 76\" preserveAspectRatio=\"none\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><rect x=\"108\" y=\"0\" width=\"24\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"25\" width=\"240\" height=\"26\" fill=\"#F3F0E8\"/><rect x=\"114\" y=\"0\" width=\"12\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"32\" width=\"240\" height=\"12\" fill=\"#CE3449\"/></svg><path d=\"M154 14H192V36Q190 54 173 63Q156 54 154 36Z\" fill=\"#E8BC3B\"/><path d=\"M155 53Q145 26 173 20Q200 26 191 53Z\" fill=\"#CE3449\"/><path d=\"M173 27L173 49\" fill=\"none\" stroke=\"#E8BC3B\" stroke-width=\"3\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "TF": {
+    "motif": "Blue field, French accents and five white stars",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><rect x=\"0\" y=\"0\" width=\"32\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"32\" y=\"0\" width=\"32\" height=\"76\" fill=\"#CE3449\"/><polygon points=\"104,27 106.78,34.17 114.46,34.6 108.5,39.46 110.47,46.9 104,42.73 97.53,46.9 99.5,39.46 93.54,34.6 101.22,34.17\" fill=\"#F3F0E8\"/><polygon points=\"130,27 132.78,34.17 140.46,34.6 134.5,39.46 136.47,46.9 130,42.73 123.53,46.9 125.5,39.46 119.54,34.6 127.22,34.17\" fill=\"#F3F0E8\"/><polygon points=\"156,27 158.78,34.17 166.46,34.6 160.5,39.46 162.47,46.9 156,42.73 149.53,46.9 151.5,39.46 145.54,34.6 153.22,34.17\" fill=\"#F3F0E8\"/><polygon points=\"182,27 184.78,34.17 192.46,34.6 186.5,39.46 188.47,46.9 182,42.73 175.53,46.9 177.5,39.46 171.54,34.6 179.22,34.17\" fill=\"#F3F0E8\"/><polygon points=\"208,27 210.78,34.17 218.46,34.6 212.5,39.46 214.47,46.9 208,42.73 201.53,46.9 203.5,39.46 197.54,34.6 205.22,34.17\" fill=\"#F3F0E8\"/>",
+    "reference_type": "administrative flag palette"
+  },
+  "UM": {
+    "motif": "US star-and-stripe palette with island wave",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"15.25\" fill=\"#CE3449\"/><rect x=\"0\" y=\"15.2\" width=\"240\" height=\"15.25\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"30.4\" width=\"240\" height=\"15.25\" fill=\"#CE3449\"/><rect x=\"0\" y=\"45.6\" width=\"240\" height=\"15.25\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"60.8\" width=\"240\" height=\"15.25\" fill=\"#CE3449\"/><rect x=\"0\" y=\"0\" width=\"84\" height=\"76\" fill=\"#29466E\"/><polygon points=\"42,12 48.57,28.96 66.73,29.97 52.63,41.45 57.28,59.03 42,49.18 26.72,59.03 31.37,41.45 17.27,29.97 35.43,28.96\" fill=\"#F3F0E8\"/><path d=\"M0 59Q30 53 60 59T120 59T180 59T240 59V76H0Z\" fill=\"#376AA0\"/>",
+    "reference_type": "parent palette and geographic motif; no single island flag"
+  },
+  "VG": {
+    "motif": "Blue ensign, shield and lamps",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><svg x=\"0\" y=\"0\" width=\"100\" height=\"76\" viewBox=\"0 0 240 76\" preserveAspectRatio=\"none\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#F3F0E8\" stroke-width=\"24\"/><path d=\"M0 0L240 76\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><path d=\"M0 76L240 0\" fill=\"none\" stroke=\"#CE3449\" stroke-width=\"9\"/><rect x=\"108\" y=\"0\" width=\"24\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"25\" width=\"240\" height=\"26\" fill=\"#F3F0E8\"/><rect x=\"114\" y=\"0\" width=\"12\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"32\" width=\"240\" height=\"12\" fill=\"#CE3449\"/></svg><path d=\"M154 14H192V36Q190 54 173 63Q156 54 154 36Z\" fill=\"#287D56\"/><circle cx=\"160\" cy=\"25\" r=\"5\" fill=\"#E8BC3B\"/><circle cx=\"186\" cy=\"25\" r=\"5\" fill=\"#E8BC3B\"/><circle cx=\"160\" cy=\"43\" r=\"5\" fill=\"#E8BC3B\"/><circle cx=\"186\" cy=\"43\" r=\"5\" fill=\"#E8BC3B\"/><circle cx=\"173\" cy=\"34\" r=\"5\" fill=\"#E8BC3B\"/><circle cx=\"173\" cy=\"54\" r=\"5\" fill=\"#E8BC3B\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "VI": {
+    "motif": "White field, gold eagle and blue wing details",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#F3F0E8\"/><path d=\"M84 19Q105 13 120 33Q135 13 156 19L132 42L120 53L108 42Z\" fill=\"#E8BC3B\"/><path d=\"M101 18H139V40Q137 58 120 67Q103 58 101 40Z\" fill=\"#F3F0E8\"/><rect x=\"108\" y=\"27\" width=\"24\" height=\"9\" fill=\"#CE3449\"/><circle cx=\"120\" cy=\"48\" r=\"8\" fill=\"#CE3449\"/><rect x=\"50\" y=\"26\" width=\"10\" height=\"28\" fill=\"#29466E\"/><rect x=\"180\" y=\"26\" width=\"10\" height=\"28\" fill=\"#29466E\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "WF": {
+    "motif": "Red, French canton and white cross abstraction",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><rect x=\"0\" y=\"0\" width=\"32\" height=\"76\" fill=\"#29466E\"/><rect x=\"32\" y=\"0\" width=\"32\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"64\" y=\"0\" width=\"32\" height=\"76\" fill=\"#CE3449\"/><polygon points=\"139,38 172,8 205,38 172,68\" fill=\"#F3F0E8\"/><rect x=\"166\" y=\"19\" width=\"12\" height=\"38\" fill=\"#CE3449\"/><rect x=\"153\" y=\"32\" width=\"38\" height=\"12\" fill=\"#CE3449\"/>",
+    "reference_type": "local customary flag reference"
+  },
+  "YT": {
+    "motif": "French tricolor and paired seahorse-inspired curves",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"0\" width=\"48\" height=\"76\" fill=\"#29466E\"/><rect x=\"192\" y=\"0\" width=\"48\" height=\"76\" fill=\"#CE3449\"/><path d=\"M95 12Q69 21 93 43Q111 57 92 65L110 66Q126 51 107 37Q94 27 111 19Z\" fill=\"#5C9EC3\"/><path d=\"M145 12Q171 21 147 43Q129 57 148 65L130 66Q114 51 133 37Q146 27 129 19Z\" fill=\"#5C9EC3\"/>",
+    "reference_type": "parent palette and local heraldic reference"
+  },
+  "MV": {
+    "motif": "Red field, green inset and white crescent",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#CE3449\"/><rect x=\"47\" y=\"12\" width=\"146\" height=\"52\" fill=\"#287D56\"/><circle cx=\"120\" cy=\"38\" r=\"23\" fill=\"#F3F0E8\"/><circle cx=\"129.66\" cy=\"35.24\" r=\"18.86\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "SM": {
+    "motif": "White and blue fields with three towers",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"38.05\" fill=\"#F3F0E8\"/><rect x=\"0\" y=\"38\" width=\"240\" height=\"38.05\" fill=\"#5C9EC3\"/><path d=\"M95 53V29H108V53H114V19H126V53H132V29H145V53Z\" fill=\"#8D6A43\"/><polygon points=\"95,29 101.5,19 108,29\" fill=\"#8D6A43\"/><polygon points=\"114,19 120,9 126,19\" fill=\"#8D6A43\"/><polygon points=\"132,29 138.5,19 145,29\" fill=\"#8D6A43\"/><rect x=\"91\" y=\"53\" width=\"58\" height=\"6\" fill=\"#287D56\"/>",
+    "reference_type": "flag-inspired"
+  },
+  "TK": {
+    "motif": "Blue field, golden canoe and Southern Cross",
+    "svg": "<rect x=\"0\" y=\"0\" width=\"240\" height=\"76\" fill=\"#29466E\"/><polygon points=\"117,59 225,59 213,67 131,67\" fill=\"#E8BC3B\"/><polygon points=\"168,7 168,53 121,53\" fill=\"#E8BC3B\"/><polygon points=\"177,15 211,53 177,53\" fill=\"#E8BC3B\"/><polygon points=\"44,6 46.27,11.87 52.56,12.22 47.68,16.2 49.29,22.28 44,18.87 38.71,22.28 40.32,16.2 35.44,12.22 41.73,11.87\" fill=\"#F3F0E8\"/><polygon points=\"24,27 26.27,32.87 32.56,33.22 27.68,37.2 29.29,43.28 24,39.87 18.71,43.28 20.32,37.2 15.44,33.22 21.73,32.87\" fill=\"#F3F0E8\"/><polygon points=\"68,26 70.27,31.87 76.56,32.22 71.68,36.2 73.29,42.28 68,38.87 62.71,42.28 64.32,36.2 59.44,32.22 65.73,31.87\" fill=\"#F3F0E8\"/><polygon points=\"44,50 46.53,56.52 53.51,56.91 48.09,61.33 49.88,68.09 44,64.3 38.12,68.09 39.91,61.33 34.49,56.91 41.47,56.52\" fill=\"#F3F0E8\"/>",
+    "reference_type": "flag-inspired"
+  }
+}
