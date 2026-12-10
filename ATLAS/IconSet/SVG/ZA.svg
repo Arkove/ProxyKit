@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · South Africa · ZA</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><rect x="0" y="0.0" width="240" height="38.02" fill="#CE3449"/><rect x="0" y="38.0" width="240" height="38.02" fill="#29466E"/><polygon points="0,0 91,38 0,76" fill="#272C30"/><path d="M0 0L94 38" stroke="#E4AF43" stroke-width="16" fill="none"/><path d="M0 76L94 38" stroke="#E4AF43" stroke-width="16" fill="none"/><path d="M0 0L102 26H240V50H102L0 76V60L78 38L0 16Z" fill="#F3F0E8"/><path d="M0 6L99 31H240V45H99L0 70V60L76 38L0 16Z" fill="#26816C"/></g><g fill="#20252A" transform="translate(21.1592 144.0269) scale(0.073862 -0.073862)"><path transform="translate(0 0)" d="M52 0H1265V306H500C554 366 607 427 658 487L1258 1216V1490H70V1184H818C765 1125 713 1065 662 1006L52 274Z"/><path transform="translate(1335 0)" d="M5 0H396L487 287H1016L1104 0H1506L991 1490H517ZM577 568 604 655C656 821 704 984 755 1167C805 984 853 821 902 655L929 568Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>
