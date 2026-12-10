@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Azerbaijan · AZ</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="25.3833" fill="#48A6A8"/><rect x="0" y="25.3333" width="240" height="25.3833" fill="#CE3449"/><rect x="0" y="50.6667" width="240" height="25.3833" fill="#287D56"/><rect x="76" y="0" width="90" height="76" fill="#CE3449"/><circle cx="107" cy="38" r="23" fill="#F3F0E8"/><circle cx="116.66" cy="35.24" r="18.86" fill="#CE3449"/><polygon points="146,26 148.07,33.01 154.49,29.51 150.99,35.93 158,38 150.99,40.07 154.49,46.49 148.07,42.99 146,50 143.93,42.99 137.51,46.49 141.01,40.07 134,38 141.01,35.93 137.51,29.51 143.93,33.01" fill="#F3F0E8"/></svg></g><g fill="#20252A" transform="translate(24.6315 143.9088) scale(0.073703 -0.073703)"><path transform="translate(0 0)" d="M5 0H396L487 287H1016L1104 0H1506L991 1490H517ZM577 568 604 655C656 821 704 984 755 1167C805 984 853 821 902 655L929 568Z"/><path transform="translate(1535 0)" d="M52 0H1265V306H500C554 366 607 427 658 487L1258 1216V1490H70V1184H818C765 1125 713 1065 662 1006L52 274Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

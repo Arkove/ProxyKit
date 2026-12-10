@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Costa Rica · CR</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><rect x="0" y="0" width="240" height="13" fill="#29466E"/><rect x="0" y="13" width="240" height="10" fill="#F3F0E8"/><rect x="0" y="23" width="240" height="30" fill="#CE3449"/><rect x="0" y="53" width="240" height="10" fill="#F3F0E8"/><rect x="0" y="63" width="240" height="13" fill="#29466E"/><circle cx="62" cy="38" r="12" fill="#F3F0E8"/><circle cx="62" cy="38" r="8" fill="#315D91"/></g><g fill="#20252A" transform="translate(21.1287 144.4644) scale(0.074449 -0.074449)"><path transform="translate(0 0)" d="M768 -24C1132 -24 1396 199 1441 541H1079C1047 383 934 290 774 290C544 290 414 461 414 744C414 1028 545 1200 774 1200C934 1200 1048 1106 1078 947H1441C1397 1289 1132 1514 768 1514C359 1514 52 1231 52 744C52 261 359 -24 768 -24Z"/><path transform="translate(1508 0)" d="M96 0H456V495H688L931 0H1311L1025 568C1181 649 1272 795 1272 986C1272 1295 1055 1490 710 1490H96ZM456 778V1195H685C830 1195 920 1113 920 986C920 860 830 778 686 778Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

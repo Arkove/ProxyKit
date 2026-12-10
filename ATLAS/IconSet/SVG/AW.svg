@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Aruba · AW</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="76" fill="#5C9EC3"/><rect x="0" y="48" width="240" height="7" fill="#E8BC3B"/><rect x="0" y="63" width="240" height="7" fill="#E8BC3B"/><polygon points="44,1 48.95,21.05 69,26 48.95,30.95 44,51 39.05,30.95 19,26 39.05,21.05" fill="#F3F0E8"/><polygon points="44,6 47.82,22.18 64,26 47.82,29.82 44,46 40.18,29.82 24,26 40.18,22.18" fill="#CE3449"/></svg></g><g fill="#20252A" transform="translate(24.7144 131.5596) scale(0.057127 -0.057127)"><path transform="translate(0 0)" d="M5 0H396L487 287H1016L1104 0H1506L991 1490H517ZM577 568 604 655C656 821 704 984 755 1167C805 984 853 821 902 655L929 568Z"/><path transform="translate(1535 0)" d="M402 0H801L991 753C1007 816 1022 889 1040 976C1058 889 1073 816 1089 753L1280 0H1678L2076 1490H1688L1540 828C1512 697 1486 567 1462 436C1436 567 1408 697 1378 828L1219 1490H862L703 828C672 696 644 565 618 434C594 565 568 696 540 828L392 1490H5Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

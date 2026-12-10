@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Congo - Kinshasa · CD</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="76" fill="#376AA0"/><path d="M0 76L240 0" fill="none" stroke="#E8BC3B" stroke-width="32"/><path d="M0 76L240 0" fill="none" stroke="#CE3449" stroke-width="22"/><polygon points="36,5 40.3,16.09 52.17,16.75 42.95,24.26 45.99,35.75 36,29.31 26.01,35.75 29.05,24.26 19.83,16.75 31.7,16.09" fill="#E8BC3B"/></svg></g><g fill="#20252A" transform="translate(21.2480 142.7548) scale(0.072154 -0.072154)"><path transform="translate(0 0)" d="M768 -24C1132 -24 1396 199 1441 541H1079C1047 383 934 290 774 290C544 290 414 461 414 744C414 1028 545 1200 774 1200C934 1200 1048 1106 1078 947H1441C1397 1289 1132 1514 768 1514C359 1514 52 1231 52 744C52 261 359 -24 768 -24Z"/><path transform="translate(1514 0)" d="M649 0C1107 0 1393 290 1393 745C1393 1200 1103 1490 649 1490H96V0ZM456 300V1190H627C901 1190 1031 1039 1031 745C1031 452 904 300 631 300Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

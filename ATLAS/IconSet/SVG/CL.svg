@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Chile · CL</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><rect x="0" y="38" width="240" height="38" fill="#CE3449"/><rect x="0" y="0" width="82" height="38" fill="#29466E"/><polygon points="41.00,4.00 44.79,13.78 55.27,14.36 47.13,20.99 49.82,31.14 41.00,25.45 32.18,31.14 34.87,20.99 26.73,14.36 37.21,13.78" fill="#F3F0E8"/></g><g fill="#20252A" transform="translate(20.9948 148.5806) scale(0.079974 -0.079974)"><path transform="translate(0 0)" d="M768 -24C1132 -24 1396 199 1441 541H1079C1047 383 934 290 774 290C544 290 414 461 414 744C414 1028 545 1200 774 1200C934 1200 1048 1106 1078 947H1441C1397 1289 1132 1514 768 1514C359 1514 52 1231 52 744C52 261 359 -24 768 -24Z"/><path transform="translate(1508 0)" d="M96 0H1116V306H456V1490H96Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

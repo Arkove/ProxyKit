@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Åland Islands · AX</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="76" fill="#376AA0"/><rect x="65.5" y="0" width="21" height="76" fill="#E8BC3B"/><rect x="0" y="27.5" width="240" height="21" fill="#E8BC3B"/><rect x="71" y="0" width="10" height="76" fill="#CE3449"/><rect x="0" y="33" width="240" height="10" fill="#CE3449"/></svg></g><g fill="#20252A" transform="translate(24.6561 140.2421) scale(0.068781 -0.068781)"><path transform="translate(0 0)" d="M5 0H396L487 287H1016L1104 0H1506L991 1490H517ZM577 568 604 655C656 821 704 984 755 1167C805 984 853 821 902 655L929 568Z"/><path transform="translate(1535 0)" d="M6 0H412L606 287C651 353 693 418 735 484C777 418 819 353 861 287L1048 0H1465L939 772L1414 1490H1018L873 1265C827 1194 783 1122 739 1051C697 1122 654 1194 609 1265L466 1490H59L542 762Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

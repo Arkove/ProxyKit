@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Congo - Brazzaville · CG</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="76" fill="#CE3449"/><polygon points="0,0 240,0 0,76" fill="#287D56"/><path d="M0 76L240 0" fill="none" stroke="#E8BC3B" stroke-width="35"/></svg></g><g fill="#20252A" transform="translate(21.3164 141.7751) scale(0.070839 -0.070839)"><path transform="translate(0 0)" d="M768 -24C1132 -24 1396 199 1441 541H1079C1047 383 934 290 774 290C544 290 414 461 414 744C414 1028 545 1200 774 1200C934 1200 1048 1106 1078 947H1441C1397 1289 1132 1514 768 1514C359 1514 52 1231 52 744C52 261 359 -24 768 -24Z"/><path transform="translate(1514 0)" d="M772 -24C1171 -24 1446 231 1446 609V811H796V547H1094C1091 393 972 290 783 290C548 290 414 458 414 744C414 1031 547 1200 779 1200C940 1200 1042 1116 1069 984H1435C1402 1301 1117 1514 766 1514C361 1514 52 1231 52 744C52 279 339 -24 772 -24Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

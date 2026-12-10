@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Central African Republic · CF</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="19.05" fill="#376AA0"/><rect x="0" y="19" width="240" height="19.05" fill="#F3F0E8"/><rect x="0" y="38" width="240" height="19.05" fill="#287D56"/><rect x="0" y="57" width="240" height="19.05" fill="#E8BC3B"/><rect x="103" y="0" width="34" height="76" fill="#CE3449"/><polygon points="37,0 39.27,5.87 45.56,6.22 40.68,10.2 42.29,16.28 37,12.87 31.71,16.28 33.32,10.2 28.44,6.22 34.73,5.87" fill="#E8BC3B"/></svg></g><g fill="#20252A" transform="translate(20.9332 147.2650) scale(0.078208 -0.078208)"><path transform="translate(0 0)" d="M768 -24C1132 -24 1396 199 1441 541H1079C1047 383 934 290 774 290C544 290 414 461 414 744C414 1028 545 1200 774 1200C934 1200 1048 1106 1078 947H1441C1397 1289 1132 1514 768 1514C359 1514 52 1231 52 744C52 261 359 -24 768 -24Z"/><path transform="translate(1514 0)" d="M96 0H456V571H1127V867H456V1184H1172V1490H96Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

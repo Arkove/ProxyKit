@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Angola · AO</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="38.05" fill="#CE3449"/><rect x="0" y="38" width="240" height="38.05" fill="#20252A"/><circle cx="126" cy="39" r="21" fill="none" stroke="#E8BC3B" stroke-width="8"/><path d="M106 56L148 17" fill="none" stroke="#E8BC3B" stroke-width="7"/><polygon points="126,7 128.53,13.52 135.51,13.91 130.09,18.33 131.88,25.09 126,21.3 120.12,25.09 121.91,18.33 116.49,13.91 123.47,13.52" fill="#E8BC3B"/></svg></g><g fill="#20252A" transform="translate(24.6575 140.0376) scale(0.068507 -0.068507)"><path transform="translate(0 0)" d="M5 0H396L487 287H1016L1104 0H1506L991 1490H517ZM577 568 604 655C656 821 704 984 755 1167C805 984 853 821 902 655L929 568Z"/><path transform="translate(1535 0)" d="M765 -24C1167 -24 1477 259 1477 744C1477 1230 1167 1514 765 1514C361 1514 52 1230 52 744C52 261 361 -24 765 -24ZM765 290C551 290 414 456 414 744C414 1033 551 1200 765 1200C978 1200 1115 1033 1115 744C1115 456 978 290 765 290Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>
