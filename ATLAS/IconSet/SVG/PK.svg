@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Pakistan · PK</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><rect x="0" y="0" width="240" height="76" fill="#26816C"/><rect x="0" y="0" width="50" height="76" fill="#F3F0E8"/><circle cx="137" cy="41" r="30" fill="#F3F0E8"/><circle cx="149.9" cy="37.1" r="24.9" fill="#26816C"/><polygon points="170.00,9.00 173.29,17.48 182.36,17.98 175.32,23.73 177.64,32.52 170.00,27.59 162.36,32.52 164.68,23.73 157.64,17.98 166.71,17.48" fill="#F3F0E8"/></g><g fill="#20252A" transform="translate(17.5960 146.4579) scale(0.077125 -0.077125)"><path transform="translate(0 0)" d="M96 0H456V482H704C1049 482 1267 677 1267 986C1267 1295 1051 1490 706 1490H96ZM456 781V1192H681C825 1192 916 1113 916 986C916 860 825 781 681 781Z"/><path transform="translate(1327 0)" d="M96 0H456V379L645 605L1028 0H1440L880 848L1419 1490H996L663 1082C594 996 525 911 456 825V1490H96Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

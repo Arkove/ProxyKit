@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Panama · PA</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="76" fill="#F3F0E8"/><rect x="120" y="0" width="120" height="38" fill="#CE3449"/><rect x="0" y="38" width="120" height="38" fill="#376AA0"/><polygon points="60,4 63.79,13.78 74.27,14.36 66.13,20.99 68.82,31.14 60,25.45 51.18,31.14 53.87,20.99 45.73,14.36 56.21,13.78" fill="#376AA0"/><polygon points="180,42 183.79,51.78 194.27,52.36 186.13,58.99 188.82,69.14 180,63.45 171.18,69.14 173.87,58.99 165.73,52.36 176.21,51.78" fill="#CE3449"/></svg></g><g fill="#20252A" transform="translate(17.7904 144.9497) scale(0.075100 -0.075100)"><path transform="translate(0 0)" d="M96 0H456V482H704C1049 482 1267 677 1267 986C1267 1295 1051 1490 706 1490H96ZM456 781V1192H681C825 1192 916 1113 916 986C916 860 825 781 681 781Z"/><path transform="translate(1333 0)" d="M5 0H396L487 287H1016L1104 0H1506L991 1490H517ZM577 568 604 655C656 821 704 984 755 1167C805 984 853 821 902 655L929 568Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

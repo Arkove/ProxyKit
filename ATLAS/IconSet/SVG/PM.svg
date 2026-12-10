@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · St. Pierre &amp; Miquelon · PM</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="76" fill="#376AA0"/><rect x="0" y="0" width="43" height="26" fill="#CE3449"/><rect x="0" y="26" width="43" height="25" fill="#E8BC3B"/><rect x="0" y="51" width="43" height="25" fill="#F3F0E8"/><polygon points="113,46 173,46 160,59 125,59" fill="#E8BC3B"/><polygon points="139,14 139,41 116,41" fill="#E8BC3B"/><polygon points="145,19 165,41 145,41" fill="#E8BC3B"/></svg></g><g fill="#20252A" transform="translate(18.4124 140.1226) scale(0.068621 -0.068621)"><path transform="translate(0 0)" d="M96 0H456V482H704C1049 482 1267 677 1267 986C1267 1295 1051 1490 706 1490H96ZM456 781V1192H681C825 1192 916 1113 916 986C916 860 825 781 681 781Z"/><path transform="translate(1333 0)" d="M96 0H449V645C449 743 442 922 438 1093C487 919 537 741 568 645L786 0H1077L1291 645C1323 745 1374 932 1424 1113C1420 936 1412 747 1412 645V0H1765V1490H1232L1042 905C1014 810 969 646 932 505C895 646 849 810 820 905L628 1490H96Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

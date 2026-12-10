@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Norway · NO</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><rect x="0" y="0" width="240" height="76" fill="#CE3449"/><rect x="76" y="0" width="27" height="76" fill="#F3F0E8"/><rect x="0" y="26" width="240" height="27" fill="#F3F0E8"/><rect x="82" y="0" width="15" height="76" fill="#29466E"/><rect x="0" y="32" width="240" height="15" fill="#29466E"/></g><g fill="#20252A" transform="translate(18.1736 141.9755) scale(0.071108 -0.071108)"><path transform="translate(0 0)" d="M96 0H456V621C456 683 455 806 450 951C527 811 598 689 641 620L1029 0H1402V1490H1042V844C1042 777 1044 656 1047 538C989 645 926 757 891 813L468 1490H96Z"/><path transform="translate(1516 0)" d="M765 -24C1167 -24 1477 259 1477 744C1477 1230 1167 1514 765 1514C361 1514 52 1230 52 744C52 261 361 -24 765 -24ZM765 290C551 290 414 456 414 744C414 1033 551 1200 765 1200C978 1200 1115 1033 1115 744C1115 456 978 290 765 290Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

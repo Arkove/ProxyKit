@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · New Caledonia · NC</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="25.3833" fill="#376AA0"/><rect x="0" y="25.3333" width="240" height="25.3833" fill="#CE3449"/><rect x="0" y="50.6667" width="240" height="25.3833" fill="#287D56"/><circle cx="92" cy="38" r="30" fill="#E8BC3B"/><path d="M92 14L92 62" fill="none" stroke="#20252A" stroke-width="6"/><polygon points="83,31 102,25 92,14" fill="#20252A"/><polygon points="82,48 102,48 92,57" fill="#20252A"/></svg></g><g fill="#20252A" transform="translate(18.1022 142.5298) scale(0.071852 -0.071852)"><path transform="translate(0 0)" d="M96 0H456V621C456 683 455 806 450 951C527 811 598 689 641 620L1029 0H1402V1490H1042V844C1042 777 1044 656 1047 538C989 645 926 757 891 813L468 1490H96Z"/><path transform="translate(1522 0)" d="M768 -24C1132 -24 1396 199 1441 541H1079C1047 383 934 290 774 290C544 290 414 461 414 744C414 1028 545 1200 774 1200C934 1200 1048 1106 1078 947H1441C1397 1289 1132 1514 768 1514C359 1514 52 1231 52 744C52 261 359 -24 768 -24Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

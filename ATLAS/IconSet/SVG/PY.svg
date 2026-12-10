@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Paraguay · PY</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="25.3833" fill="#CE3449"/><rect x="0" y="25.3333" width="240" height="25.3833" fill="#F3F0E8"/><rect x="0" y="50.6667" width="240" height="25.3833" fill="#29466E"/><circle cx="120" cy="38" r="24" fill="#F3F0E8"/><circle cx="120" cy="38" r="18" fill="none" stroke="#287D56" stroke-width="5"/><polygon points="120,25 123.29,33.48 132.36,33.98 125.32,39.73 127.64,48.52 120,43.59 112.36,48.52 114.68,39.73 107.64,33.98 116.71,33.48" fill="#E8BC3B"/></svg></g><g fill="#20252A" transform="translate(17.6346 146.1583) scale(0.076723 -0.076723)"><path transform="translate(0 0)" d="M96 0H456V482H704C1049 482 1267 677 1267 986C1267 1295 1051 1490 706 1490H96ZM456 781V1192H681C825 1192 916 1113 916 986C916 860 825 781 681 781Z"/><path transform="translate(1333 0)" d="M558 0H907V533L1448 1490H1039L815 1057C787 1003 760 949 735 895C708 949 680 1003 651 1057L416 1490H5L558 533Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>

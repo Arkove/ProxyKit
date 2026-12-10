@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">ATLAS · Nicaragua · NI</title>
+<defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="30"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect x="8" y="8" width="240" height="240" fill="#F3F0E8"/>
+<g transform="translate(8 172)"><svg width="240" height="76" viewBox="0 0 240 76"><rect x="0" y="0" width="240" height="25.3833" fill="#376AA0"/><rect x="0" y="25.3333" width="240" height="25.3833" fill="#F3F0E8"/><rect x="0" y="50.6667" width="240" height="25.3833" fill="#376AA0"/><polygon points="120,13 149,58 91,58" fill="#E8BC3B"/><polygon points="120,21 141,52 99,52" fill="#5C9EC3"/><polygon points="100,52 120,40 24100,52" fill="#287D56"/></svg></g><g fill="#20252A" transform="translate(42.3953 150.5000) scale(0.082550 -0.082550)"><path transform="translate(0 0)" d="M96 0H456V621C456 683 455 806 450 951C527 811 598 689 641 620L1029 0H1402V1490H1042V844C1042 777 1044 656 1047 538C989 645 926 757 891 813L468 1490H96Z"/><path transform="translate(1522 0)" d="M456 1490H96V0H456Z"/></g></g>
+<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="29.25" fill="none" stroke="#20252A" stroke-opacity=".11" stroke-width="1.5"/>
+</svg>
