@@ -1,53 +1,100 @@
-# ATLAS Global — Region Type Series
+<h1 align="center">A T L A S</h1>
+<p align="center"><strong>Global Region Type Series</strong></p>
+<p align="center">Typography meets geography.<br>以字标识别地域，以几何重构旗帜。</p>
+<p align="center"><code>v2.0</code> · <code>249 ISO regions</code> · <code>PNG + SVG</code> · <a href="LICENSE.md"><code>CC BY-NC 4.0</code></a></p>
 
-地理字标系列 / v2.0
+<p align="center">
+  <img src="Other/Preview-Core.png" width="960" alt="ATLAS 地区图标及浅色、深色小尺寸显示预览">
+</p>
 
-<img src="Other/Preview-Core.png" width="1000" alt="ATLAS 核心六款预览">
-<img src="Other/Preview-Expansion.png" width="1000" alt="ATLAS 全球扩展精选">
+<p align="center">
+  <a href="Other/Preview-All.png">全量图标预览</a> ·
+  <a href="Other/coverage.csv">地区覆盖清单</a> ·
+  <a href="Other/manifest.json">JSON 索引</a>
+</p>
 
-ATLAS 是适用于 Egern 等支持远程 PNG 的客户端的地区字标图标库。暖白色基底、深墨色字标与经过简化和重新构图的旗帜几何元素组成统一的视觉系统。
+## About / 关于 ATLAS
 
-## 覆盖与兼容
+ATLAS 是一套面向网络工具与代理客户端的地区字标图标。设计以大字号字母、暖白色底面与旗帜几何元素为基础，将地域特征融入统一的视觉系统。每款图标都以清晰的地区代码为主要识别信息，并通过色彩和几何构图体现地域差异。
 
-249/249 个 ISO 3166-1 alpha-2 正式分配的地区代码（国家、地区和属地），另有 EU（欧盟）、UN（联合国）、XK（科索沃，非 ISO 扩展）以及 UK 兼容文件。GB 是英国的 ISO 正式代码；为保持 v1/Qure 使用习惯，GB.png 与 UK.png 完全相同，图标内显示 UK。合计 253 个文件名、252 款独立设计，253 个 PNG 与 253 个 SVG。v2 新增 181 款；v1 的 72 个 PNG 和 72 个 SVG 全部逐字节保留。
+适用于 Egern 及其他支持自定义远程 PNG 图标的客户端。
 
-26 个经 Qure Color 订阅清单确认的地区缩写与旧版兼容。**推荐部署在独立 ATLAS 目录，切勿直接覆盖 Qure 全库。** ATLAS 中 AI=安圭拉、CC=科科斯群岛、LA=老挝；与 Qure 同名非地区资源可能冲突。全名国旗、功能、地图类图标不在本项目范围。
+## Collection / 图标系列
 
-## 在 Egern 中使用
+| 覆盖范围 | 规格 |
+| --- | --- |
+| ISO 3166-1 alpha-2 | 249 / 249 |
+| 扩展代码 | EU、UN、XK |
+| 兼容文件名 | UK（GB 的兼容别名） |
+| 独立设计 | 252 款 |
+| 文件数量 | 253 PNG + 253 SVG |
+| PNG | 256 × 256 px，透明背景 |
+| SVG | 自包含矢量路径，无外部字体依赖 |
 
-将整个项目根目录上传至 GitHub 公开仓库内的 `ATLAS/` 目录。替换下方的 OWNER、REPO、BRANCH 为实际值：
+<p align="center">
+  <img src="Other/Preview-Expansion.png" width="960" alt="ATLAS 全球地区扩展图标精选">
+</p>
+
+[查看全部 253 个图标文件名的预览](Other/Preview-All.png) · [浅色模式 24/32 px](Other/QA-Light-32-24.png) · [深色模式 24/32 px](Other/QA-Dark-32-24.png)
+
+## Usage / 使用方法
+
+在 Egern 的策略组图标设置中填入相应的 PNG 远程地址；也可以在 YAML 配置中设置 `icon` 字段。
 
 ```yaml
-icon: https://raw.githubusercontent.com/OWNER/REPO/BRANCH/ATLAS/IconSet/Color/HK.png
+icon: https://raw.githubusercontent.com/Arkove/ProxyKit/main/ATLAS/IconSet/Color/HK.png
 ```
 
-按地区代码更换文件名，例如 TW.png、JP.png、SG.png、UK.png、US.png。若项目直接部署于独立仓库根目录，则移除 URL 中的 `ATLAS/`。部署后先确认 Raw URL 返回 HTTP 200 和 PNG 图片。更新现有链接后，如果客户端仍显示旧缓存，可使用不同的版本目录或带提交 SHA 的 Raw 链接。
+以上为本项目在公开仓库 `ATLAS/` 目录中的实际地址，按地区代码更换文件名即可。若项目位于仓库根目录，则删除 URL 中的 `ATLAS/`。
 
-## 浏览与维护
+| 地区 | 文件 |
+| --- | --- |
+| 香港 | [HK.png](IconSet/Color/HK.png) |
+| 台湾 | [TW.png](IconSet/Color/TW.png) |
+| 日本 | [JP.png](IconSet/Color/JP.png) |
+| 新加坡 | [SG.png](IconSet/Color/SG.png) |
+| 英国 | [UK.png](IconSet/Color/UK.png) / [GB.png](IconSet/Color/GB.png) |
+| 美国 | [US.png](IconSet/Color/US.png) |
 
-[全量预览](Other/Preview-All.png) · [新增精选](Other/Preview-Expansion.png) · [浅色 24/32 px](Other/QA-Light-32-24.png) · [深色 24/32 px](Other/QA-Dark-32-24.png)
+其他地区按两位字母代码选择文件。`GB` 是英国的 ISO 正式代码，GB 与 UK 文件内容相同，图标内统一显示 UK。
 
-[交互式预览](preview.html)（将 ZIP 解压后直接用浏览器打开，可离线搜索与调整尺寸） · [完整 CSV 清单](Other/coverage.csv) · [JSON manifest](Other/manifest.json) · [Qure 兼容映射](Other/qure-letter-map.json) · [校验结果](Other/validation.json)
+将项目下载并解压后，打开 [preview.html](preview.html) 可离线搜索地区、调整预览尺寸、切换深浅色模式及下载单个图标。
 
-`IconSet/Color/`：256 × 256 RGBA PNG。`IconSet/SVG/`：可编辑 SVG（字体轮廓路径，无外部资源）。`Other/motifs-v2.json`：新增图标的几何构图与参考类型。`Other/SHA256SUMS.txt`：全部图标的 SHA-256 校验值。SVG 为维护时的主文件；修改后可按 256 × 256 重新渲染 PNG。
+## Design / 设计体系
 
-## 视觉规范与特别地区
+字标负责识别，旗帜元素提供地域特征。全系列采用 Inter Display ExtraBold 字形、暖白 `#F3F0E8` 与深墨 `#20252A`，结合统一的 256 px 画布、30 px 圆角、透明边距及底部几何构图。所有图形采用平面化表达，无渐变或阴影；文字在 SVG 中已转为路径。
 
-画布 256 px，8 px 透明边距、240 px 图标色块、30 px 圆角、暖白 #F3F0E8、深墨 #20252A、最大字标宽 206 px、上部字标区域与底部 76 px 图形区域；无渐变、无阴影。Inter Display ExtraBold 转轮廓，无需在设备上安装字体。
+旗帜元素经过艺术化简化与重新构图，部分属地采用所属地区配色或当地代表性符号。具体设计选择见 [资料来源与设计说明](SOURCES.md)。
 
-旗帜元素为独立绘制的简化艺术构图，允许缩减星数、徽章细节及旗帜比例，服务于小尺寸地区识别。不是标准旗帜文件或政治地位声明。没有统一正式旗帜的属地采用所属地区配色或地理特征，例如 BQ、AQ、HM、UM、BV、SJ。AF 采用历史三色配色，因现行旗帜国际地位存在争议；SY 采用 2025 年宪法宣言所定绿白黑与三颗红星；IO 保留 ISO 代码及对应传统旗帜参考。当地非正式旗帜、行政旗帜与其他特殊选择在 manifest 的 reference_type 中记录。并非每个地区的旗帜法律地位都经过逐一官方核查。
+## Files / 项目结构
 
-## 参考与来源
+```text
+IconSet/
+  Color/        256 px PNG
+  SVG/          矢量源文件
+Other/          预览、地区索引、兼容映射及校验记录
+preview.html    离线交互预览
+README.md       项目说明
+SOURCES.md      资料来源与设计说明
+LICENSE.md      非商业许可与商业授权说明
+```
 
-- ISO 3166 官方说明：https://www.iso.org/iso-3166-country-codes.html
-- 地区代码集合：pycountry，ISO 3166-1 数据，生成时 249 个代码；与 https://flagicons.lipis.dev/ 所列 ISO 集合数量交叉核对。
-- 旗帜参考：https://flagicons.lipis.dev/ ；https://commons.wikimedia.org/wiki/Dependent_territory_flags
-- Qure 兼容命名来源：https://raw.githubusercontent.com/Koolson/Qure/master/Other/QureColor.json
-- 叙利亚旗帜参考：https://en.wikisource.org/wiki/File:Flag_of_Syria.svg
-- Inter 字体：Rasmus Andersson 与贡献者，SIL Open Font License 1.1，https://rsms.me/inter/ 。本项目不分发字体文件。
+如需替换其他图标库中的地区字标，建议将 ATLAS 放在独立目录中，避免同名文件覆盖原有功能图标。兼容命名见 [地区映射](Other/qure-letter-map.json)。
 
-ATLAS 采用独立绘制的图案，不复制 Qure 原始 PNG 或 SVG。感谢 Koolson/Qure 提供的地区大字图标使用场景与命名灵感。
+## Maintenance / 维护
 
-## 校验状态
+当前版本 v2.0，已通过 ISO 代码覆盖、PNG/SVG 文件对应、图像尺寸、透明边距及矢量文件结构检查，并生成 24/32 px 深浅色预览。详细结果见 [校验报告](Other/validation.json) 和 [SHA-256 校验清单](Other/SHA256SUMS.txt)。Egern 真机显示效果仍待验证。
 
-249 个 ISO 代码全部存在，PNG/SVG 对应、尺寸、透明背景、矢量路径、自包含 SVG、v1 字节一致性以及新 SVG/PNG 像素一致性均通过自动校验。已生成并检查全量浅色/深色 24/32 px 联系表。未在 Egern 真机环境中测试。
+如发现地区代码错误、几何图形不准确或小尺寸识别问题，欢迎[提交 Issue](https://github.com/Arkove/ProxyKit/issues/new)，并附上地区代码及相关截图。
+
+## License / 使用许可
+
+ATLAS 图标采用 [Creative Commons Attribution-NonCommercial 4.0 International（CC BY-NC 4.0）](https://creativecommons.org/licenses/by-nc/4.0/) 许可，在项目权利人有权授权的范围内，允许免费进行非商业使用、分享和修改。公开分享时须注明 ATLAS 项目及来源，链接至许可证，并注明是否修改。个人在代理客户端中使用图标无需付费，即使客户端本身为付费软件。
+
+商业使用须事先取得项目权利人的单独书面授权并支付约定的许可费用。商业软件集成、付费订阅服务、商业素材包及其他以商业利益或金钱报酬为主要目的的使用，不包含在公开许可中。
+
+如需商业授权，请通过[本仓库 Issue](https://github.com/Arkove/ProxyKit/issues)联系项目维护者，说明使用场景、产品名称、分发方式及授权范围。具体费用与条款另行协商。
+
+The ATLAS icon artwork is available under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Commercial use requires a separate paid license and prior written permission from the rights holder. For commercial licensing enquiries, please contact the project maintainer via [GitHub Issues](https://github.com/Arkove/ProxyKit/issues).
+
+完整授权范围见 [LICENSE.md](LICENSE.md)。
